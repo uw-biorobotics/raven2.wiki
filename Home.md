@@ -1,15 +1,15 @@
 # Welcome to the raven2 wiki!
 
-What is Raven
+What is Raven  (blake)
 
-History and Milestones
+History and Milestones  (blake)
 
-Specifications
+Specifications  (Kyle)
 
-Software
+Software   (Melodie)
 
-Research Community
+Research Community  (Yangming)
 
-Commercialization
+Commercialization (blake)
 
-Publications
+Publications  (Yibo)
