@@ -1,10 +1,13 @@
 # Welcome to the raven2 wiki!
 
-## What is Raven  (blake)    ((Image))
+## What is Raven  (blake) 
+
+![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006.jpg)
 
 Raven and Raven II are robotic systems developed to aid research in Surgical Robotics (link).   
 Raven's design was developed for endoscopic surgery in which long slender tools are used to access inside the body
 with small incisions and minimal scars.  Intuitive Surgical Inc has commercialized an endoscopic surgical robot with great success in hospitals worldwide.  The Raven system however is more friendly to researchers as it is lower cost, and has completely open source software.
+
 
 ## History and Milestones  (blake)
 
