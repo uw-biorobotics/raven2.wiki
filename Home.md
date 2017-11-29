@@ -30,6 +30,11 @@ US-based researchers.
 
 * 2012: the University of Washington spun out Applied Dexterity to manufacture, sell, and support the Raven-II. 
 
+* 2013: Raven II played a role in the movie [Ender's Game](https://en.wikipedia.org/wiki/Ender%27s_Game_(film))
+(see minute 58).
+
+* 2016: Raven II played a role in the short lived NBC series [Heartbeat](https://en.wikipedia.org/wiki/Heartbeat_(2016_TV_series))
+
 * 2016: University of Washington and Johns Hopkins University began a NSF-funded project to improve the Raven software base and to unify its API with [daVinci Research Kit](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page).
 
 
