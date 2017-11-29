@@ -36,8 +36,8 @@ US-based researchers.
 
 ## Sponsors
 
-# [US Army Medical Research and Materiel Command](https://en.wikipedia.org/wiki/United_States_Army_Medical_Research_and_Materiel_Command) (Raven-I)
-# [US National Science Foundation](https://en.wikipedia.org/wiki/National_Science_Foundation) (Raven-II)
+* [US Army Medical Research and Materiel Command](https://en.wikipedia.org/wiki/United_States_Army_Medical_Research_and_Materiel_Command) (Raven-I)
+* [US National Science Foundation](https://en.wikipedia.org/wiki/National_Science_Foundation) (Raven-II)
 
 
 ## Specifications  (Kyle)
