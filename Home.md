@@ -26,10 +26,10 @@ US-based researchers.
 
 ![Raven-II build at UCSC](https://github.com/uw-biorobotics/raven2/blob/master/RavenII_Instruments_wiki.jpg)
 
-* in about 2011, Raven-II Software was integrated with the [Robot Operating System "ROS"](
+* in about 2011, Raven-II Software was integrated with the [the Robot Operating System "ROS"](https://en.wikipedia.org/wiki/Robot_Operating_System)
 * In 2012, the University of Washington spun out Applied Dexterity to manufacture, sell, and support the Raven-II. 
 
-* 2016: University of Washington and Johns Hopkins University began a NSF-funded project to improve the Raven software base and to unify its API with [the Robot Operating System "ROS"](https://en.wikipedia.org/wiki/Robot_Operating_System)
+* 2016: University of Washington and Johns Hopkins University began a NSF-funded project to improve the Raven software base and to unify its API with [daVinci Research Kit](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page).
 
 
 
