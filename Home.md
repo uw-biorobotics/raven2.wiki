@@ -51,7 +51,10 @@ The Raven II software is constantly updating for new features and bug fixes, the
 
 ## Research Community  (Yangming)
 
-## Commercialization (blake)
+## Commercialization
+
+In 2012, Patents and intellectual property for Raven and Raven-II were licensed to a newly formed spin-out company,
+Applied Dexterity Inc,  by the University of Washington.
 
 ## Publications  (Yibo)
 
