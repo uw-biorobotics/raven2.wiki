@@ -1,6 +1,6 @@
 # Welcome to the raven2 wiki!
 
-## What is Raven  (blake) ![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006x250.jpg)
+## What is Raven ![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006x250.jpg)
 
 Raven and Raven II are robotic systems developed to aid research in [Surgical Robotics](https://en.wikipedia.org/wiki/Robot-assisted_surgery).    
 Raven's design was developed for endoscopic surgery in which long slender tools are used to access inside the body
@@ -9,25 +9,26 @@ with small incisions and minimal scars.  Intuitive Surgical Inc has commercializ
 
 ## History and Milestones  (blake)
 
-Raven was developed by Prof. Blake Hannaford and Prof. Jacob Rosen at the [University of Washington Biorobotics Lab](http://brl.ee.washington.edu). 
+Raven was developed by Prof. Blake Hannaford and Prof. Jacob Rosen at the Biorobotics Lab of the [University of Washington](https://en.wikipedia.org/wiki/University_of_Washington). 
 * Raven began in about 2001 with submission of a proposal from the [University of Washington](https://en.wikipedia.org/wiki/University_of_Washington) 
-to the [US Army Medical Research and Material Command](mrmc.amedd.army.mil/) for funding. 
+to the [US Army Medical Research and Materiel Command](https://en.wikipedia.org/wiki/United_States_Army_Medical_Research_and_Materiel_Command) for funding. 
 * Work began in early 2002
-* Field demonstrations in Desert (US Army Sponsored HAPSMRT project).
+* 2005: Field demonstrations in Desert (US Army Sponsored HAPSMRT project).
 
 ![Raven Desert Experiment](https://github.com/uw-biorobotics/raven2/blob/master/Hap_Pano_wiki.jpg)
 
-* Underwater Habitat Field Experiment ([Project Neemo](https://en.wikipedia.org/wiki/NEEMO)
+* 2006: Underwater Habitat Field Experiment ([Project Neemo](https://en.wikipedia.org/wiki/NEEMO)
 
 ![Raven Underwater Experiment](https://github.com/uw-biorobotics/raven2/blob/master/DiverPeekNeemo_wiki.jpg)
 
-* UW Began a project supported by the US National Science Foundation to build 8 Raven-II systems for 
+* 2010: UW Began a project supported by the US National Science Foundation to build 8 Raven-II systems for 
 US-based researchers.   
 
 ![Raven-II build at UCSC](https://github.com/uw-biorobotics/raven2/blob/master/RavenII_Instruments_wiki.jpg)
 
-* in about 2011, Raven-II Software was integrated with the [the Robot Operating System "ROS"](https://en.wikipedia.org/wiki/Robot_Operating_System)
-* In 2012, the University of Washington spun out Applied Dexterity to manufacture, sell, and support the Raven-II. 
+* 2011: Raven-II Software was integrated with the [the Robot Operating System "ROS"](https://en.wikipedia.org/wiki/Robot_Operating_System)
+
+* 2012: the University of Washington spun out Applied Dexterity to manufacture, sell, and support the Raven-II. 
 
 * 2016: University of Washington and Johns Hopkins University began a NSF-funded project to improve the Raven software base and to unify its API with [daVinci Research Kit](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page).
 
@@ -35,8 +36,8 @@ US-based researchers.
 
 ## Sponsors
 
-# [US Army Medical Research and Materiel Command](http://mrmc.amedd.army.mil/) (Raven-I)
-# [US National Science Foundation](https://www.nsf.gov) (Raven-II)
+# [US Army Medical Research and Materiel Command](https://en.wikipedia.org/wiki/United_States_Army_Medical_Research_and_Materiel_Command) (Raven-I)
+# [US National Science Foundation](https://en.wikipedia.org/wiki/National_Science_Foundation) (Raven-II)
 
 
 ## Specifications  (Kyle)
@@ -53,3 +54,8 @@ The Raven II software is constantly updating for new features and bug fixes, the
 ## Commercialization (blake)
 
 ## Publications  (Yibo)
+
+## External Links
+# [University of Washington Biorobotics Lab](http://brl.ee.washington.edu)
+# [Applied Dexterity Inc.](http://Applieddexterity.com)
+# [dVRK](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page)
