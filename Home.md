@@ -20,7 +20,7 @@ The Raven II software is completely open source and can be found on the uw-bioro
 
 Recently, we also developed a [coding style guide](https://github.com/uw-biorobotics/raven2/tree/master/code_style) for future implementations or extended software working with Raven II. Although most of the Raven code was developed before determining a style guide and therefore are not entirely congruent with the guidlines specified in this repository, we now advise all new files follow the conventions. And updating the old files is a work in progress.
 
-The Raven II software is constantly updating for new features and bug fixes, the lastest software release was 16.10. All users from the Raven Community should get a notification email from  Andrew Lewis from Applied Dexterity once there is a new release, and will be able to download the most current code from the [gitHub page](https://github.com/uw-biorobotics/raven2). Finally, the [RAVEN User guide](https://docs.google.com/document/d/1_21dWhSnXXl0f1e8hjI8vc1neqhOySVY7MGV3GLBImw/edit?usp=sharing) is an instruction for using, maintaining, and troubleshooting your RAVEN. 
+The Raven II software is constantly updating for new features and bug fixes, the lastest software release was 16.10. All users from the Raven Community should get a notification email from  Andrew Lewis from Applied Dexterity once there is a new release, and will be able to download the most current code from the [gitHub page](https://github.com/uw-biorobotics/raven2). Finally, the [RAVEN User guide](https://docs.google.com/document/d/1_21dWhSnXXl0f1e8hjI8vc1neqhOySVY7MGV3GLBImw/edit?usp=sharing) is an instruction for using, maintaining, and troubleshooting the Raven robotic system. 
 
 ## Research Community  (Yangming)
 
