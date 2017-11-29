@@ -1,1 +1,0 @@
-![Raven System in an Office](https://photos.app.goo.gl/DyJ96nFoejNrNwUY2)
