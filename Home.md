@@ -16,6 +16,11 @@ Raven was developed by Prof. Blake Hannaford and Prof. Jacob Rosen at the [Unive
 ## Specifications  (Kyle)
 
 ## Software   (Melody)
+The Raven II software is completely open source and can be found on the uw-biorobotics [gitHub page] (https://github.com/uw-biorobotics/raven2). For more understanding of the code hierarchy, there is a [Doxygen page] (http://astro.ee.washington.edu/raven2docs/) for Raven II software documentation. Several essential files in the Raven II software are drafted as comprehensible flowcharts, which can be found [here] (https://drive.google.com/drive/folders/0B6MKY4JFyoCobDhDUGc0b1lhNGc?usp=sharing).
+
+Recently, we also developed a [coding style guide] (https://github.com/uw-biorobotics/raven2/tree/master/code_style) for future implementations or extended software working with Raven II. Although most of the Raven code was developed before determining a style guide and therefore are not entirely congruent with the guidlines specified in this repository. Updating the old files is a work in progress, but for now we advise all new files follow the conventions.
+
+Finally, this [RAVEN User guide] (https://docs.google.com/document/d/1_21dWhSnXXl0f1e8hjI8vc1neqhOySVY7MGV3GLBImw/edit?usp=sharing) is an instruction for using, maintaining, and troubleshooting your RAVEN. 
 
 ## Research Community  (Yangming)
 
