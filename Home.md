@@ -2,7 +2,7 @@
 
 ## What is Raven  (blake) 
 
-![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006.jpg)
+![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006x250.jpg)
 
 Raven and Raven II are robotic systems developed to aid research in Surgical Robotics (link).   
 Raven's design was developed for endoscopic surgery in which long slender tools are used to access inside the body
