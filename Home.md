@@ -15,7 +15,7 @@ Raven was developed by Prof. Blake Hannaford and Prof. Jacob Rosen at the [Unive
 
 ## Specifications  (Kyle)
 
-## Software   (Melodie)
+## Software   (Melody)
 
 ## Research Community  (Yangming)
 
