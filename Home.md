@@ -17,6 +17,27 @@ to the [US Army Medical Research and Material Command](mrmc.amedd.army.mil/) for
 
 ![Raven Desert Experiment](https://github.com/uw-biorobotics/raven2/blob/master/Hap_Pano_wiki.jpg)
 
+* Underwater Habitat Field Experiment ([Project Neemo](https://en.wikipedia.org/wiki/NEEMO)
+
+![Raven Underwater Experiment](https://github.com/uw-biorobotics/raven2/blob/master/DiverPeekNeemo_wiki.jpg)
+
+* UW Began a project supported by the US National Science Foundation to build 8 Raven-II systems for 
+US-based researchers.   
+
+![Raven-II build at UCSC](https://github.com/uw-biorobotics/raven2/blob/master/RavenII_Instruments_wiki.jpg)
+
+* in about 2011, Raven-II Software was integrated with the [Robot Operating System "ROS"](
+* In 2012, the University of Washington spun out Applied Dexterity to manufacture, sell, and support the Raven-II. 
+
+* 2016: University of Washington and Johns Hopkins University began a NSF-funded project to improve the Raven software base and to unify its API with [the Robot Operating System "ROS"](https://en.wikipedia.org/wiki/Robot_Operating_System)
+
+
+
+## Sponsors
+
+# [US Army Medical Research and Materiel Command](http://mrmc.amedd.army.mil/) (Raven-I)
+# [US National Science Foundation](https://www.nsf.gov) (Raven-II)
+
 
 ## Specifications  (Kyle)
 
