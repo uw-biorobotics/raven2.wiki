@@ -7,7 +7,7 @@ Raven's design was developed for endoscopic surgery in which long slender tools 
 with small incisions and minimal scars.  Intuitive Surgical Inc has commercialized an endoscopic surgical robot with great success in hospitals worldwide.  The Raven system however is more friendly to researchers as it is lower cost, and has completely open source software.
 
 
-## History and Milestones  (blake)
+## History and Milestones
 
 Raven was developed by Prof. Blake Hannaford and Prof. Jacob Rosen at the Biorobotics Lab of the [University of Washington](https://en.wikipedia.org/wiki/University_of_Washington). 
 * Raven began in about 2001 with submission of a proposal from the [University of Washington](https://en.wikipedia.org/wiki/University_of_Washington) 
