@@ -56,6 +56,6 @@ The Raven II software is constantly updating for new features and bug fixes, the
 ## Publications  (Yibo)
 
 ## External Links
-# [University of Washington Biorobotics Lab](http://brl.ee.washington.edu)
-# [Applied Dexterity Inc.](http://Applieddexterity.com)
-# [dVRK](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page)
+* [University of Washington Biorobotics Lab](http://brl.ee.washington.edu)
+* [Applied Dexterity Inc.](http://Applieddexterity.com)
+* [dVRK](http://research.intusurg.com/dvrkwiki/index.php?title=Main_Page)
