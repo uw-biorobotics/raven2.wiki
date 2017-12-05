@@ -17,7 +17,7 @@ to the [US Army Medical Research and Materiel Command](https://en.wikipedia.org/
 
 ![Raven Desert Experiment](https://github.com/uw-biorobotics/raven2/blob/master/Hap_Pano_wiki.jpg)
 
-* 2006: Underwater Habitat Field Experiment ([Project Neemo](https://en.wikipedia.org/wiki/NEEMO)
+* 2006: Underwater Habitat Field Experiment ([Project Neemo](https://en.wikipedia.org/wiki/NEEMO))
 
 ![Raven Underwater Experiment](https://github.com/uw-biorobotics/raven2/blob/master/DiverPeekNeemo_wiki.jpg)
 
