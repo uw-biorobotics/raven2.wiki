@@ -45,7 +45,7 @@ US-based researchers.
 * [US National Science Foundation](https://en.wikipedia.org/wiki/National_Science_Foundation) (Raven-II)
 
 
-## Specifications  (Kyle)
+## Specifications
 
 The 120 mm wide base is narrow enough to support two Raven-IIs mounted on either side of the surgery site, allowing for a total of up to four Raven-II arms to be applied to a single surgical field. The Raven-II system is compatible with a host of surgical tools, including a grasper designed by Manuel Moreyra (U.S. Patent #6 969 385). The grasper has 4 degrees of freedom (wrist roll, wrist yaw, and finger pitch times two fingers) and is 10 mm in diameter.
 
@@ -58,14 +58,14 @@ The key features of the Raven system are as follows.
 6. Open TCP/IP interface between the user interface and robot, logging, and access to all control signals.
 7. A community of research groups using the Raven.
 
-## Software   (Melody)
+## Software
 The Raven-II software is completely open sourced and can be found on the uw-biorobotics [gitHub page](https://github.com/uw-biorobotics/raven2). For more understanding of the code hierarchy, there is a [Doxygen page](http://astro.ee.washington.edu/raven2docs/) of Raven-II software documentations. Several essential files in the Raven-II software are drafted as comprehensible flowcharts, which can be found [here](https://drive.google.com/drive/folders/0B6MKY4JFyoCobDhDUGc0b1lhNGc?usp=sharing).
 
 Recently, we also developed a [coding style guide](https://github.com/uw-biorobotics/raven2/tree/master/code_style) for future implementations or extended software working with Raven-II. Although most of the Raven code was developed before determining a style guide and therefore are not entirely congruent with the guidlines specified in this repository, we now advise all new files follow the conventions. And updating the old files is a work in progress.
 
 The Raven-II software is constantly updating for new features and bug fixes, the lastest software release was 16.10. All users from the Raven Community should get a notification email from  Andrew Lewis from Applied Dexterity once there is a new release, and will be able to download the most current code from the [gitHub page](https://github.com/uw-biorobotics/raven2). Finally, the [RAVEN User guide](https://docs.google.com/document/d/1_21dWhSnXXl0f1e8hjI8vc1neqhOySVY7MGV3GLBImw/edit?usp=sharing) is an instruction for using, maintaining, and troubleshooting the Raven robotic system. 
 
-## Research Community  (Yangming)
+## Research Community
 As one of the most popular robotic surgery research platform, Raven robots dwell in 18 institutes now, and 2 more are joinning in spring 2018.
 The 18 Raven sites are:
 * [BioRobotics Laboratory](http://brl.ee.washington.edu/) (PI: [Blake Hannaford](http://www.ee.washington.edu/people/blake-hannaford/)) – University of Washington, Seattle, WA
@@ -90,9 +90,7 @@ The 18 Raven sites are:
 ## Commercialization
 
 In 2012, Patents and intellectual property for Raven-I and Raven-II were licensed to a newly formed spin-out company,
-Applied Dexterity Inc,  by the University of Washington.
-
-## Publications  (Yibo)
+Applied Dexterity Inc, by the University of Washington.
 
 ## External Links
 * [University of Washington Biorobotics Lab](http://brl.ee.washington.edu)
