@@ -2,7 +2,7 @@
 
 **Table of Contents**
 
-- [What is Raven](#What is Raven)
+- [What is Raven](##What is Raven)
 - [Credit / Citation](#credit--citation)
 - [Links](#links)
   - [Community](#community)
