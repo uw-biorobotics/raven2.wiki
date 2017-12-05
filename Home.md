@@ -68,7 +68,7 @@ The Raven II software is constantly updating for new features and bug fixes, the
 ## Research Community  (Yangming)
 As one of the most popular robotic surgery research platform, Raven robots dwell in 18 institutes now, and 2 more will join us by spring 2018.
 The 18 Raven sites are:
-* [BioRobotics Laboratory](http://brl.ee.washington.edu/) (PI: Blake Hannaford) – University of Washington, Seattle, WA
+* [BioRobotics Laboratory](http://brl.ee.washington.edu/) (PI: [Blake Hannaford](http://www.ee.washington.edu/people/blake-hannaford/)) – University of Washington, Seattle, WA
 * Bionics Lab (PI: Jacob Rosen) – University of California Los Angeles
 * Harvard Biorobotics Lab (PI:  Robert D. Howe) – Harvard University
 * Computational Interaction and Robotics Lab (PI: Gregory D. Hager,) – Johns Hopkins University
