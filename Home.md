@@ -47,7 +47,7 @@ US-based researchers.
 
 ## Specifications  (Kyle)
 
-The 120 mm wide base is narrow enough to support two Raven-IIs mounted on either side of the surgery site, allowing for a total of up to four Raven-II arms to be applied to a single surgical field. The Raven-II system includes one removable tool, a grasper designed by Manuel Moreyra (U.S. Patent #6 969 385). The grasper has 4 degrees of freedom (wrist roll, wrist yaw, and finger pitch times two fingers) and is 10 mm in diameter.
+The 120 mm wide base is narrow enough to support two Raven IIs mounted on either side of the surgery site, allowing for a total of up to four Raven II arms to be applied to a single surgical field. The Raven II system is compatible with a host of surgical tools, including a grasper designed by Manuel Moreyra (U.S. Patent #6 969 385). The grasper has 4 degrees of freedom (wrist roll, wrist yaw, and finger pitch times two fingers) and is 10 mm in diameter.
 
 The key features of the Raven system are as follows.
 1. Two seven-axis spherical manipulators with a remote motion center and 10-mm wristed instruments with compact drive mechanisms and interchangeable instruments.
