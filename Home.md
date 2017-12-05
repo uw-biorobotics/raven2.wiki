@@ -47,6 +47,17 @@ US-based researchers.
 
 ## Specifications  (Kyle)
 
+The 120 mm wide base is narrow enough to support two Raven-IIs mounted on either side of the surgery site, allowing for a total of up to four Raven-II arms to be applied to a single surgical field. The Raven-II system includes one removable tool, a grasper designed by Manuel Moreyra (U.S. Patent #6 969 385). The grasper has 4 degrees of freedom (wrist roll, wrist yaw, and finger pitch times two fingers) and is 10 mm in diameter.
+
+The key features of the Raven system are as follows.
+1. Two seven-axis spherical manipulators with a remote motion center and 10-mm wristed instruments with compact drive mechanisms and interchangeable instruments.
+2. Open hardware interfaces.
+3. 1000-Hz real-time control software distributed under the LGPL license.
+4. PLC-based safety processor for robust experimental (but not clinical) use.
+5. Integration with the ROS open source robotic control library for easy interfacing with robotics software and programming models.
+6. Open TCP/IP interface between the user interface and robot, logging, and access to all control signals.
+7. A community of research groups using the Raven.
+
 ## Software   (Melody)
 The Raven II software is completely open source and can be found on the uw-biorobotics [gitHub page](https://github.com/uw-biorobotics/raven2). For more understanding of the code hierarchy, there is a [Doxygen page](http://astro.ee.washington.edu/raven2docs/) of Raven II software documentations. Several essential files in the Raven II software are drafted as comprehensible flowcharts, which can be found [here](https://drive.google.com/drive/folders/0B6MKY4JFyoCobDhDUGc0b1lhNGc?usp=sharing).
 
