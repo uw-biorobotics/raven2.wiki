@@ -66,7 +66,7 @@ Recently, we also developed a [coding style guide](https://github.com/uw-biorobo
 The Raven II software is constantly updating for new features and bug fixes, the lastest software release was 16.10. All users from the Raven Community should get a notification email from  Andrew Lewis from Applied Dexterity once there is a new release, and will be able to download the most current code from the [gitHub page](https://github.com/uw-biorobotics/raven2). Finally, the [RAVEN User guide](https://docs.google.com/document/d/1_21dWhSnXXl0f1e8hjI8vc1neqhOySVY7MGV3GLBImw/edit?usp=sharing) is an instruction for using, maintaining, and troubleshooting the Raven robotic system. 
 
 ## Research Community  (Yangming)
-As one of the most popular robotic surgery research platform, Raven robots dwell in 18 institutes now, and 2 more will join us by spring 2018.
+As one of the most popular robotic surgery research platform, Raven robots dwell in 18 institutes now, and 2 more are joinning in spring 2018.
 The 18 Raven sites are:
 * [BioRobotics Laboratory](http://brl.ee.washington.edu/) (PI: [Blake Hannaford](http://www.ee.washington.edu/people/blake-hannaford/)) – University of Washington, Seattle, WA
 * Bionics Lab (PI: Jacob Rosen) – University of California Los Angeles
