@@ -1,17 +1,5 @@
 # Welcome to the raven2 wiki!
 
-**Table of Contents**
-
-- [What is Raven](## What is Raven)
-- [Credit / Citation](#credit--citation)
-- [Links](#links)
-  - [Community](#community)
-  - [Software](#software)
-- [Updates](#updates)
-  - [Firmware](#firmware)
-  - [Software](#software-1)
-- [Acknowledgments](#acknowledgments)
-
 ## What is Raven ![Raven in an Office](https://github.com/uw-biorobotics/raven2/blob/master/raven_in_office2006x250.jpg)
 
 Raven and Raven II are robotic systems developed to aid research in [Surgical Robotics](https://en.wikipedia.org/wiki/Robot-assisted_surgery).    
