@@ -68,24 +68,24 @@ The Raven II software is constantly updating for new features and bug fixes, the
 ## Research Community  (Yangming)
 As one of the most popular robotic surgery research platform, Raven robots dwell in 18 institutes now, and 2 more will join us by spring 2018.
 The 18 Raven sites are:
-BioRobotics Laboratory (PI: Blake Hannaford) – University of Washington, Seattle, WA
-Bionics Lab (PI: Jacob Rosen) – University of California Los Angeles
-Harvard Biorobotics Lab (PI:  Robert D. Howe) – Harvard University
-Computational Interaction and Robotics Lab (PI: Gregory D. Hager,) – Johns Hopkins University
-Robotics and Mechatronics Lab (PI: Shane Farritor?) – University of Nebraska
-Center for Advanced Surgical and Interventional Technology (CASIT) – University of California Los Angeles
-Berkeley Laboratory for Automation Science and Engineering (PI: Ken Goldberg) – University of California Berkeley
-CHARM: Collaborative Haptics and Robotics in Medicine (PI: Allison Okamura) – Stanford University
-Laboratory of Informatics, Robotics, and Microelectronics – University of Montpellier, France
-Robotics Laboratory (PI: Zhihua Qu?) – University of Central Florida
-CSTAR: Canadian Surgical Technologies and Advanced Robotics (PI: R.V. Patel) – University of Western Ontario
-Center for Bionics – Korea Institute of Science and Technology
-Hamlyn Centre for Robotic Surgery (PI: Guang-Zhong Yang) – Imperial College London
-Biomedical Robotics Lab (PI: Ilana Nisky) – Ben Gurion University
-Cognitive and Applied Robotics (CARO) group – Maersk Mc-Kinney Moller Institute – University of Southern Denmark 
-Center for Robotics and Intelligent Machines (CRIM) (PI: Yuan Jiahu) – Chongqing Institute for Green and Intelligent Technology
-Coordinated Science Lab (CSL) – University of Illinois Urbana-Champaign
-WWAMI Institute for Simulation in Healthcare (WISH) –  University of Washington Medical School
+*BioRobotics Laboratory (PI: Blake Hannaford) – University of Washington, Seattle, WA
+*Bionics Lab (PI: Jacob Rosen) – University of California Los Angeles
+*Harvard Biorobotics Lab (PI:  Robert D. Howe) – Harvard University
+*Computational Interaction and Robotics Lab (PI: Gregory D. Hager,) – Johns Hopkins University
+*Robotics and Mechatronics Lab (PI: Shane Farritor?) – University of Nebraska
+*Center for Advanced Surgical and Interventional Technology (CASIT) – University of California Los Angeles
+*Berkeley Laboratory for Automation Science and Engineering (PI: Ken Goldberg) – University of California Berkeley
+*CHARM: Collaborative Haptics and Robotics in Medicine (PI: Allison Okamura) – Stanford University
+*Laboratory of Informatics, Robotics, and Microelectronics – University of Montpellier, France
+*Robotics Laboratory (PI: Zhihua Qu?) – University of Central Florida
+*CSTAR: Canadian Surgical Technologies and Advanced Robotics (PI: R.V. Patel) – University of Western Ontario
+*Center for Bionics – Korea Institute of Science and Technology
+*Hamlyn Centre for Robotic Surgery (PI: Guang-Zhong Yang) – Imperial College London
+*Biomedical Robotics Lab (PI: Ilana Nisky) – Ben Gurion University
+*Cognitive and Applied Robotics (CARO) group – Maersk Mc-Kinney Moller Institute – University of Southern Denmark 
+*Center for Robotics and Intelligent Machines (CRIM) (PI: Yuan Jiahu) – Chongqing Institute for Green and Intelligent Technology
+*Coordinated Science Lab (CSL) – University of Illinois Urbana-Champaign
+*WWAMI Institute for Simulation in Healthcare (WISH) –  University of Washington Medical School
 
 ## Commercialization
 
