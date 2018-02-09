@@ -1,4 +1,3 @@
-======================
  Development workflow
 ======================
 .. contents::
