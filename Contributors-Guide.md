@@ -130,9 +130,7 @@ Copy in the root of your project directory the file ``cpplint_raven.py``, locate
 
 ### Cpplint Usage
 
-You can run `cpplint` in several ways:
-
-# Command Line
+Open your preferred terminal.
 
 Run on a single file:
 
@@ -180,7 +178,8 @@ The second should define the file. It should include sections on:
 
 **Example**
 
-``/** \file  grav_comp.cpp
+``` C
+/** \file  grav_comp.cpp
  *
  *  \brief Functions for calculating gravity torques
  *
@@ -204,7 +203,8 @@ The second should define the file. It should include sections on:
  *  \date February 2013
  *
  *  \ingroup control
- */``
+ */
+ ```
 
 
 ### Functions
@@ -214,15 +214,17 @@ The second should define the file. It should include sections on:
 * `\param` - one line for each parameter and what the value means in english
 * `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference)
 
-> `/**`
-> `* getCurrentG()`
-> `* \brief Return the current gravity vector from whatever power knows `it.
-> `*`
-> `* \param device   the robot device that needs gravity compensation`
-> `* \param m        the current mechanism (arm) being compensated`
-> `*`
-> `* \return gravity vector in m/s^2`
-> `*/` 
+``` C
+/**
+* getCurrentG()
+* \brief Return the current gravity vector from whatever power knows it
+*
+* \param device   the robot device that needs gravity compensation
+* \param m        the current mechanism (arm) being compensated
+*
+* \return gravity vector in m/s^2
+*/
+```
 
 # Create your environment
 
