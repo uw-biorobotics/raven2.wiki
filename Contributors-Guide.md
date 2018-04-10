@@ -521,7 +521,7 @@ understand your commit here, if necessary.
 
 **Example of a good commit message**
 
-Here is an example commit message (from the commit from the [sympy project](https://github.com/sympy/sympy))::
+Here is an example commit message (from the commit from the [sympy project](https://github.com/sympy/sympy)):
 
     integrals: Improved speed of heurisch() and revised tests
 
@@ -592,15 +592,15 @@ But a good title and description will help in the review process.
 
 The title should be brief but descriptive.
 
-* Give your pull request a helpful title that summarises what your contribution does. In some cases `Fix <ISSUE TITLE>` is enough `Fix #<ISSUE NUMBER>` is not enough. Example, **don't** write "fixes #1234" there; such references are more useful in the description section.
+* Give your pull request a helpful title that summarises what your contribution does. In some cases `Fix <ISSUE TITLE>` is enough `Fix #<ISSUE NUMBER>` is not enough. Example, **don't** write "fixes #11" there; such references are more useful in the description section.
 
 * **do** include the prefix "[WIP]" if you aren't ready to have the pull request merged and remove the prefix when you *are* ready
 
 The description (also called the OP or Opening Paragraph) is a good place to:
 
 * show what you have done, perhaps comparing output from master with the output after your changes
-* refer to the issue that was addressed like "#1234"; that format will automatically create a link to the corresponding issue or pull request, e.g. "This is similar to the problem in issue #1234...". This format also works in the discussion section of the pull request.
-* use phrases like "closes #1234" or "fixed #1234" (or similar that [follow the auto-close syntax] (https://help.github.com/articles/closing-issues-via-commit-messages) and are also [discussed here] (https://github.com/blog/1506-closing-issues-via-pull-requests)) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request.
+* refer to the issue that was addressed like "#11"; that format will automatically create a link to the corresponding issue or pull request, e.g. "This is similar to the problem in issue #11...". This format also works in the discussion section of the pull request.
+* use phrases like "closes #11" or "fixed #11" (or similar that [follow the auto-close syntax] (https://help.github.com/articles/closing-issues-via-commit-messages) and are also [discussed here] (https://github.com/blog/1506-closing-issues-via-pull-requests)) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request.
 
 See also [github's own guidelines for pull requests](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
 
@@ -611,7 +611,7 @@ The best way to make a change is to add a new commit in your local repository
 and simply repeat push command:
 
     $ git commit
-    $ git push github 1234_sequences
+    $ git push github issue/11
 
 Note that if you do any rebasing or in any way edit your commit history, you will have to add
 the `-f` (force) option to the push command for it to work:
