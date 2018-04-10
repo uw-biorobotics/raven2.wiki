@@ -69,7 +69,6 @@ All those are described in Workflow process, but before
 you read that, it would be useful to acquaint yourself with Coding
 conventions in Raven-II.
 
-If you have any questions you can ask them on the `mailing list`_.
 
 # Raven Coding Style
 
@@ -94,7 +93,7 @@ When naming objects, names should identify what a function does in as simple a w
 
  * Install **clang_format**:
 
-   ``sudo apt-get install -y clang-format-3.6``
+   ``$ sudo apt-get install -y clang-format-3.6``
 
  * Then symlink or copy in the root of your project directory the file ``.clang_format``, located in this repo. For example, place it on your computer here:
 
@@ -110,15 +109,15 @@ Open your preferred terminal.
 
 Format single file:
 
-    `clang-format-3.6 -i -style=file file.cpp`
+    ``clang-format-3.6 -i -style=file file.cpp``
     
 or to output changed file and compare with a diff tool:
 
-    `clang-format-3.6 -style=file file.cpp > file_clanged.cpp`
+    ``clang-format-3.6 -style=file file.cpp > file_clanged.cpp``
 
 Format entire directory recursively including subfolders:
 
-    `find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1`
+    ``find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1``
     
 For more information on Clang, please refer to the [Clang documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).
 
@@ -137,15 +136,15 @@ You can run `cpplint` in several ways:
 
 Run on a single file:
 
-    `python cpplint_raven.py file.cpp 2> file_linted.txt`
+    ``python cpplint_raven.py file.cpp 2> file_linted.txt``
     
 Run on entire directory recursively including subfolders:
 
-    `python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt`
+    ``python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt``
 
 Output a error categorical summary of a project:
 
-    `python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"`
+    ``python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"``
     
 The style guide and cpplint_raven.py are based on those developed by Google. For more information on the lint tool, see message below.
 
@@ -159,7 +158,7 @@ and we welcome patches to improve it.
 The linting tool takes a list of files as input. For full usage instructions,
 please see the output of:
 
-  `./cpplint_raven.py --help`
+  ``./cpplint_raven.py --help``
 
 
 ##  Comments
@@ -172,15 +171,15 @@ The first should define the copyright, license and warranty rules that apply to 
 
 The second should define the file. It should include sections on:
 * `\file` - file name
-* `\brief' - purpose of tile
-* `\fn' - list of functions and where they are referenced in the file
+* `\brief` - purpose of tile
+* `\fn` - list of functions and where they are referenced in the file
 * `\log` - a log of when changes were made and by whom
 * `\author` - a list of people who have edited the file, sorted by date of persons first change
 * `\data` - date the file was created
 * `\ingroup` - what group is this file a part of (should generally be part of control in master)
 
 **Example**
-```/** \file  grav_comp.cpp
+`/** \file  grav_comp.cpp
  *
  *  \brief Functions for calculating gravity torques
  *
@@ -191,7 +190,7 @@ The second should define the file. It should include sections on:
  *  \fn    These are the 3 functions in grav_comp.cpp file. 
  *         Functions marked with "*" are called explicitly from other files.
  *             (1) getCurrentG
- * 	      *(2) getGravityTorque			:uses (1)(3)
+ *        *(2) getGravityTorque         :uses (1)(3)
  *             (3) getMotorTorqueFromJointTorque
  * 
  *  \log   Re-written March 2013 by Andy Lewis and Hawkeye King
@@ -204,7 +203,7 @@ The second should define the file. It should include sections on:
  *  \date February 2013
  *
  *  \ingroup control
- */```
+ */`
 
 ### Functions
 
@@ -213,15 +212,15 @@ The second should define the file. It should include sections on:
 * `\param` - one line for each parameter and what the value means in english
 * `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference) 
 
-```/**
+`/**
  * getCurrentG()
  * \brief Return the current gravity vector from whatever power knows it.
  *
  * \param device   the robot device that needs gravity compensation
- * \param m		   the current mechanism (arm) being compensated
+ * \param m        the current mechanism (arm) being compensated
  *
  * \return gravity vector in m/s^2
- */```
+ */`
 
 # Create your environment
 
@@ -236,11 +235,11 @@ This is done only once.
 
 Install git via your native package management system:
 
-    $ yum install git
+    ```$ yum install git```
 
 or
 
-    $ sudo apt-get install git
+    ```$ sudo apt-get install git```
 
 **Windows and Mac OS X**:
 
@@ -259,14 +258,14 @@ In addition, we use this info to associate your commits with your GitHub account
 
 To set these, enter the code below, replacing the name and email with your own (`--global` is optional).::
 
-    $ git config --global user.name "Firstname Lastname"
-    $ git config --global user.email "your_email@youremail.com"
+    ``$ git config --global user.name "Firstname Lastname"``
+    ``$ git config --global user.email "your_email@youremail.com"``
 
 The name should be your actual name, not your GitHub username.
 
 These global options (i.e. applying to all repositories) are placed in `~/.gitconfig`. To edit the file from command line: ::
 
-    $ git config --global --edit
+    ``$ git config --global --edit``
 
 You can edit this file to add setup colors and some handy shortcuts: ::
 
@@ -313,60 +312,54 @@ It can be convenient in future to tune the bash prompt to display the current gi
 
 The easiest way to do it, is to add the snippet below to your .bashrc or .bash_profile:
 
-    PS1="[\u@\h \W\$(git branch 2> /dev/null | grep -e '\* ' | sed 's/^..\(.*\)/{\1}/')]\$ "
+    ``PS1="[\u@\h \W\$(git branch 2> /dev/null | grep -e '\* ' | sed 's/^..\(.*\)/{\1}/')]\$ "``
 
 But better is to use `git-completion` from the `git` source. This also has the advantage of adding tab completion to just about every git command. It also includes many other useful features, for example,
 promptings. To use `git-completion`, first download the `git` source code (about 27 MiB), then copy
 the file to your profile directory::
 
-    $ git clone git://git.kernel.org/pub/scm/git/git.git
-    $ cp git/contrib/completion/git-completion.bash ~/.git-completion.sh
+    ``$ git clone git://git.kernel.org/pub/scm/git/git.git``
+    ``$ cp git/contrib/completion/git-completion.bash ~/.git-completion.sh``
 
 Read instructions in `~/.git-completion.sh`
 
 Note that if you install git from the package manager in many Linux distros, this file is already installed for you.  You can check if it is installed by seeing if tab completion works on git commands (try, e.g., `git commi<TAB>`, or `git log --st<TAB>`). You can also check if the PS1 commands work by doing something like::
 
-    $ PS1='\W $(__git_ps1 "%s")\$ '
+    ``$ PS1='\W $(__git_ps1 "%s")\$ '``
 
 And your command prompt should change to something like::
 
-    Raven-II master$
+    ``Raven-II master$``
 
 Note, it is important to define your PS1 using single quotes ('), not double quotes ("), or else bash will not update the branch name.
 
 ### Create GitHub account
 
-As you are going to use [GitHub](github.com) you should have a GitHub account. If you have not one yet then sign up at:
-
-    - https://github.com/signup/free
+As you are going to use [GitHub](github.com) you should have a GitHub account. If you have not one yet then sign up at: https://github.com/signup/free
 
 ### Set up SSH keys
 
-To establish a secure connection between your computer and GitHub see detailed instructions at [github.com/settings/keys](https://github.com/settings/keys).
+To establish a secure connection between your computer and GitHub see detailed instructions at https://github.com/settings/keys.
 
 ### Fork Raven-II project
 
-Create your own *fork* of the Raven-II project (if you have not yet). Go to the Raven-II GitHub repository:
-
-    - https://github.com/uw-biorobotics/raven2
+Create your own *fork* of the Raven-II project (if you have not yet). Go to the Raven-II GitHub repository: https://github.com/uw-biorobotics/raven2
 
 and click the “Fork” button.
 
-Now you have your own repository for the Raven-II project. If your username in GitHub is `mynick` then the address of the forked project will look something like:
-
-    - https://github.com/mynick/raven2
+Now you have your own repository for the Raven-II project. If your username in GitHub is `mynick` then the address of the forked project will look something like: https://github.com/mynick/raven2
 
 ### Clone Raven-II
 
 On your machine browse to where you would like to store Raven-II, and clone (download) the latest
 code from Raven-II's original repository:
 
-    $ git clone git://github.com/uw-biorobotics/raven2.git
-    $ cd raven2
+    ``$ git clone git://github.com/uw-biorobotics/raven2.git``
+    ``$ cd raven2``
 
 Then assign your read-and-write repo to a remote called "github":
 
-    $ git remote add github git@github.com:mynick/raven2.git
+    ``$ git remote add github git@github.com:mynick/raven2.git``
 
 
 For more information about GitHub forking and tuning see: [1](http://help.github.com/pull-requests/), [2](http://help.github.com/fork-a-repo/) or [3](http://help.github.com/linux-set-up-git/)
@@ -401,16 +394,16 @@ See the next section for naming branches.
 
 To create and checkout (that is, make it the working branch) a new branch, say `issue/11`:
 
-    $ git branch issue/11
-    $ git checkout issue/11
+    ``$ git branch issue/11``
+    ``$ git checkout issue/11``
 
 or in one command using :1
 
-    $ git checkout -b issue/11
+    ``$ git checkout -b issue/11``
 
 To view all branches, with your current branch highlighted, type:
 
-    $ git branch
+    ``$ git branch``
 
 And remember, **never type the following commands in master**: `git merge`, `git commit`, `git rebase`.
 
