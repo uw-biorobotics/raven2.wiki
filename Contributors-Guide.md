@@ -1,12 +1,8 @@
- Development workflow
-======================
-.. contents::
-..
+#  Development workflow
 
-Introduction
-============
+## Introduction
 
-In raven2_ we encourage collaborative work.
+In [raven-II](https://github.com/uw-biorobotics/raven2) we encourage collaborative work.
 
 Everyone is welcome to join and to implement new feature, fix some bug, give
 general advice, etc. Also, we try to discuss everything and to review each
@@ -31,23 +27,18 @@ is the code pushed in.
 
 Like it takes effort to write good and clear code, reviewing other's work needs
 effort too. There are good practices how to do this so that reviewing is fun
-for both the author and the reviewer. We try to follow these good practices, and
-we'll try to show you how to follow them too.
+for both the author and the reviewer. We try to follow these good practices.
 
-When reviewing other's patches you *learn* a lot, so why not participate
-as a reviewer too? Anyone regardless of technical skill can help review code,
-and it's an excellent way for newcomers to learn about Raven-II's development
-process and community.
+Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterity.com) or the [BioRobotics Lab](http://brl.ee.washington.edu)
 
-How to contribute to the code base
-==================================
+# How to contribute to the code base
 
-License: `New GNU License`_ (see the `LICENSE`_ file for details) covers all files in the Raven-II repository unless stated otherwise.
+License: GNU LESSER GENERAL PUBLIC LICENSE v3.0 (see the LICENSE file for details) covers all files in the Raven-II repository unless stated otherwise.
 By submitting your patch, you are agreeing to let your work be licensed under this.
 
 There are a few ways to create and send a patch.
 
-The best way is to send a GitHub pull request against the `uw-biorobotics/raven2`_ repository. We'll review it and push it in.
+The best way is to send a GitHub pull request against the repository. We'll review it and push it in.
 The GitHub pull request is the preferred method, because it makes it easy for us to review and push the code in.
 
 More quickly, but not convenient for reviewing and merging, is to create a patch-file using git alone.
@@ -60,41 +51,46 @@ forgotten due to inactivity.
 
 The basic work-flow for both variants is a follows:
 
-1. `Create your environment`_, if it was not created earlier.
-2. `Pick an issue to fix`_
-3. `Create a new branch`_.
-4. `Modify code`_ and/or create tests of it.
-5. `Be sure that all tests of Raven-II pass`_.
-6. Only then `commit the changes`_.
-7. `Create a patch file or pull request for GitHub`_.
+1. Create your environment, if it was not created earlier.
+2. Pick an issue to fix or a feature to add.
+3. Create a new branch.
+4. Modify code and/or create tests of it.
+5. Be sure that all tests of Raven-II pass. (Testing document in the works)
+6. Only then commit the changes.
+7. Create a patch file or pull request for GitHub.
 
 After you've submitted your patch, it will be reviewed by reviewers.
 They may request you to make changes, in which case you may need to:
 
-* `Update your pull request`_
-* `Synchronize with master uw-biorobotics/raven2`_
+* Update your pull request
+* Synchronize with master uw-biorobotics/raven2
 
-All those are described in `Workflow process`_, but before
-you read that, it would be useful to acquaint yourself with `Coding
-conventions in Raven-II`_.
+All those are described in Workflow process, but before
+you read that, it would be useful to acquaint yourself with Coding
+conventions in Raven-II.
 
 If you have any questions you can ask them on the `mailing list`_.
 
-Raven Coding Style
-==================
+# Raven Coding Style
 
 Much of the Raven code was developed before determining a style guide and therefore many older files are not congruent with the guidlines specified in this repository. Updating the old files may be the subject of future work, but for now we advise all new files follow the conventions detailed here.
 
-This repository includes a file containing naming conventions (naming.md) and two files for ensuring code compliance with common Raven style conventions: 
+Two files for ensuring code compliance with common Raven style conventions: 
 
 * .clang_format -- configuration file used by Clang to clean up whitespace errors
 
 * cpplint_raven.py -- python script to detect code style errors 
 
-Refer to naming.md for guidelines on naming files, functions, variables, etc. 
+When naming objects, names should identify what a function does in as simple a way as possible. It is acceptable to abbreviate words in cases where it is obvious (e.x. gravity -> grav). Other naming conventions:
 
-Clang Setup
-~~~~~~~~~~~
+* functions should be named using lowerCamelCase ( e.x. void someFunctionForFun (void) )
+
+* file names should be lower case with _ separating words (e.x. grav_comp.cpp)
+
+* variables currently don't have a standard naming convention.
+
+
+### Clang Setup (linux)
 
  * Install **clang_format**:
 
@@ -108,53 +104,48 @@ Clang Setup
 
 > **Note: clang makes changes to your files and while it is highly unlikely these changes will affect code execution behavior, this cannot be guaranteed**
 
-Clang Usage
-~~~~~~~~~~~
+### Clang Usage
 
-You can run **clang_format** in several ways:
-
-# Command Line
+Open your preferred terminal.
 
 Format single file:
 
-    clang-format-3.6 -i -style=file file.cpp
+    `clang-format-3.6 -i -style=file file.cpp`
     
 or to output changed file and compare with a diff tool:
 
-    clang-format-3.6 -style=file file.cpp > file_clanged.cpp
+    `clang-format-3.6 -style=file file.cpp > file_clanged.cpp`
 
 Format entire directory recursively including subfolders:
 
-    find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1
+    `find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1`
     
 For more information on Clang, please refer to the [Clang documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).
 
 
-Cpplint Setup
-~~~~~~~~~~~~~
+### Cpplint Setup
 
 Copy in the root of your project directory the file ``cpplint_raven.py``, located in this repo. For example, place it on your computer here:
 
    ``/opt/raven_2/raven_ros/raven_2/cpplint_raven.py``
 
-Cpplint Usage
-~~~~~~~~~~~~~
+### Cpplint Usage
 
-You can run **cpplint** in several ways:
+You can run `cpplint` in several ways:
 
 # Command Line
 
 Run on a single file:
 
-    python cpplint_raven.py file.cpp 2> file_linted.txt
+    `python cpplint_raven.py file.cpp 2> file_linted.txt`
     
 Run on entire directory recursively including subfolders:
 
-    python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt
+    `python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt`
 
 Output a error categorical summary of a project:
 
-    python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"
+    `python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"`
     
 The style guide and cpplint_raven.py are based on those developed by Google. For more information on the lint tool, see message below.
 
@@ -168,91 +159,86 @@ and we welcome patches to improve it.
 The linting tool takes a list of files as input. For full usage instructions,
 please see the output of:
 
-  ./cpplint_raven.py --help
+  `./cpplint_raven.py --help`
 
-Unit tests are provided in cpplint_unittest.py. This file can safely be ignored
-by end users who have downloaded this package and only want to run the lint
-tool.
 
-Comments
----------------------
+##  Comments
 
-``prime``'s docstring is an example of a well formatted docstring::
+###  Files
 
-        """Return the nth prime.
+All files should have two block comments at the top.
 
-    Primes are indexed as prime(1) = 2, prime(2) = 3, etc.... The nth prime is
-    approximately n*log(n) and can never be larger than 2**n.
+The first should define the copyright, license and warranty rules that apply to all files.
 
-    See Also
-    ========
-    Raven-II.ntheory.primetest.isprime, primerange, primepi
+The second should define the file. It should include sections on:
+* `\file` - file name
+* `\brief' - purpose of tile
+* `\fn' - list of functions and where they are referenced in the file
+* `\log` - a log of when changes were made and by whom
+* `\author` - a list of people who have edited the file, sorted by date of persons first change
+* `\data` - date the file was created
+* `\ingroup` - what group is this file a part of (should generally be part of control in master)
 
-    References
-    ==========
-    .. [1] http://primes.utm.edu/glossary/xpage/BertrandsPostulate.html
+**Example**
+```/** \file  grav_comp.cpp
+ *
+ *  \brief Functions for calculating gravity torques
+ *
+ *  \desc  These functions will calculate gravity loads on each of the first 3 DOFs with predefined mass properties.
+ *         However, arbitrary gravity vectors can be specified in the currParams data structure, which are then
+ *         used in these calculations.
+ *
+ *  \fn    These are the 3 functions in grav_comp.cpp file. 
+ *         Functions marked with "*" are called explicitly from other files.
+ *             (1) getCurrentG
+ * 	      *(2) getGravityTorque			:uses (1)(3)
+ *             (3) getMotorTorqueFromJointTorque
+ * 
+ *  \log   Re-written March 2013 by Andy Lewis and Hawkeye King
+ *         Equations re-derived for UW Kinematics formulations for Raven II
+ *         See Andy's MS thesis or ICRA '14 paper for technical details.
+ * 
+ *  \author Hawkeye King
+ *          Andrew Lewis
+ *
+ *  \date February 2013
+ *
+ *  \ingroup control
+ */```
 
-    Examples
-    ========
-    >>> from Raven-II import prime
-    >>> prime(10)
-    29
-    >>> prime(1)
-    2
+### Functions
 
-    """
+* The first line should define the function name
+* `\brief` - defines what the function does
+* `\param` - one line for each parameter and what the value means in english
+* `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference) 
 
-For more information see [[Writing documentation]] article on wiki.
+```/**
+ * getCurrentG()
+ * \brief Return the current gravity vector from whatever power knows it.
+ *
+ * \param device   the robot device that needs gravity compensation
+ * \param m		   the current mechanism (arm) being compensated
+ *
+ * \return gravity vector in m/s^2
+ */```
 
-C++
---------
-
-Raven-II uses a single codebase for Python 2 and Python 3 (the currently supported
-versions are Python 2.7, 3.3, 3.4, and 3.5). This means that your code needs
-to run in both Python 2 and Python 3.
-
-To make this easier, there are many functions in ``Raven-II.core.compatibility``
-that should be used when there are differences between the two Python
-versions.  To see what things you can import from that file, look at `its
-source
-<https://github.com/uw-biorobotics/raven2/blob/master/Raven-II/core/compatibility.py>`_.
-
-If you need to use additional functions or methods that change names
-from Python 2 to Python 3, it is far better to add to
-``Raven-II.core.compatibility`` and import from there than to bloat
-individual source files with version-specific logic.
-In general, the Python 3 names are to be preferred, but this is not an
-absolute requirement.  For example, the current codebase uses xrange extensively.
-
-You should also make sure that you have::
-
-    from __future__ import print_function, division
-
-at the top of each file. This will make sure that ``print`` is a function, and
-that ``1/2`` does floating point division and not integer division. You should
-also be aware that all imports are absolute, so ``import module`` will not
-work if ``module`` is a module in the same directory as your file.  You will
-need to use ``import .module``.
-
-Create your environment
-=======================
+# Create your environment
 
 The first step to contributing to the code base is creating your development environment.
 This is done only once.
 
-Set up git
-----------
+## Set up git
 
-Install git
-~~~~~~~~~~~
+### Install git
 
 **Linux-like systems**:
 
-Install git via your native package management system: ::
+Install git via your native package management system:
 
     $ yum install git
 
-or::
+or
 
     $ sudo apt-get install git
 
@@ -266,8 +252,7 @@ get git installed into the terminal.
 If you do decide to use the GitHub GUI, you should make sure that any "sync
 does rebase" option is disabled in the settings.
 
-Configure git settings
-~~~~~~~~~~~~~~~~~~~~~~
+### Configure git settings
 
 Git tracks who makes each commit by checking the user’s name and email.
 In addition, we use this info to associate your commits with your GitHub account.
@@ -303,10 +288,9 @@ You can edit this file to add setup colors and some handy shortcuts: ::
         log1 = log --pretty=oneline --abbrev-commit
         logs = log --stat
 
-Mergetools
-~~~~~~~~~~
+### Mergetools
 
-Git is setup to use a merge tool. I recommend you setup a diff and merge tool such as kdiff3 (kdiff3_). On a mac the config looks like: ::
+Git is setup to use a merge tool. I recommend you setup a diff and merge tool such as kdiff3 or diffmerge. On a mac a config for kdiff3 looks like: 
 
     [difftool "kdiff3"]
         path = /Applications/kdiff3.app/Contents/MacOS/kdiff3
@@ -323,12 +307,11 @@ Git is setup to use a merge tool. I recommend you setup a diff and merge tool su
     [merge]
         tool = kdiff3
 
-Tune bash prompt
-~~~~~~~~~~~~~~~~
+### Tune bash prompt
 
 It can be convenient in future to tune the bash prompt to display the current git branch.
 
-The easiest way to do it, is to add the snippet below to your .bashrc or .bash_profile::
+The easiest way to do it, is to add the snippet below to your .bashrc or .bash_profile:
 
     PS1="[\u@\h \W\$(git branch 2> /dev/null | grep -e '\* ' | sed 's/^..\(.*\)/{\1}/')]\$ "
 
@@ -339,7 +322,7 @@ the file to your profile directory::
     $ git clone git://git.kernel.org/pub/scm/git/git.git
     $ cp git/contrib/completion/git-completion.bash ~/.git-completion.sh
 
-Read instructions in '~/.git-completion.sh'
+Read instructions in `~/.git-completion.sh`
 
 Note that if you install git from the package manager in many Linux distros, this file is already installed for you.  You can check if it is installed by seeing if tab completion works on git commands (try, e.g., `git commi<TAB>`, or `git log --st<TAB>`). You can also check if the PS1 commands work by doing something like::
 
@@ -351,22 +334,17 @@ And your command prompt should change to something like::
 
 Note, it is important to define your PS1 using single quotes ('), not double quotes ("), or else bash will not update the branch name.
 
-Create GitHub account
-~~~~~~~~~~~~~~~~~~~~~
+### Create GitHub account
 
-As you are going to use `GitHub`_  you should have a GitHub account. If you have not one yet then sign up at:
+As you are going to use [GitHub](github.com) you should have a GitHub account. If you have not one yet then sign up at:
 
     - https://github.com/signup/free
 
-Set up SSH keys
-~~~~~~~~~~~~~~~
+### Set up SSH keys
 
-To establish a secure connection between your computer and GitHub see detailed instructions in [11]_.
+To establish a secure connection between your computer and GitHub see detailed instructions at [github.com/settings/keys](https://github.com/settings/keys).
 
-If you have any problems with SSH access to GitHub, read the troubleshooting instructions at [12]_, or ask us in mail-list.
-
-Fork Raven-II project
-~~~~~~~~~~~~~~~~~~~~~
+### Fork Raven-II project
 
 Create your own *fork* of the Raven-II project (if you have not yet). Go to the Raven-II GitHub repository:
 
@@ -374,117 +352,74 @@ Create your own *fork* of the Raven-II project (if you have not yet). Go to the 
 
 and click the “Fork” button.
 
-    [[img/dev-guide-forking.png]]
-
 Now you have your own repository for the Raven-II project. If your username in GitHub is `mynick` then the address of the forked project will look something like:
 
     - https://github.com/mynick/raven2
 
-    [[img/dev-guide-forking-result.png]]
-
-Clone Raven-II
-~~~~~~~~~~~~~~
+### Clone Raven-II
 
 On your machine browse to where you would like to store Raven-II, and clone (download) the latest
-code from Raven-II's original repository (about 77 MiB)::
+code from Raven-II's original repository:
 
     $ git clone git://github.com/uw-biorobotics/raven2.git
     $ cd raven2
 
-Then assign your read-and-write repo to a remote called "github"::
+Then assign your read-and-write repo to a remote called "github":
 
     $ git remote add github git@github.com:mynick/raven2.git
 
 
-For more information about GitHub forking and tuning see: [8]_, [9]_ and [11]_.
+For more information about GitHub forking and tuning see: [1](http://help.github.com/pull-requests/), [2](http://help.github.com/fork-a-repo/) or [3](http://help.github.com/linux-set-up-git/)
 
-Install other software
-----------------------
+## Install other software
 
-Raven-II development uses a few tools that are not included in a basic Python distribution.  You won't really need them until you are getting ready to submit a pull request, but to save time later, you can install:
+### ROS 
+Currently using ROS kinetic, we recommend doing full install
 
-* Sphinx documentation generator (package sphinx-doc on Debian-based systems)
-* Python coverage library (package python-coverage)
-* Programs needed for building docs, such as rsvg-convert. An up-to-date list is is 
-  maintained in doc/README.rst
+**Linux-like systems**:
 
-Set up virtual environments
----------------------------
+follow the instructions on the ROS wiki - http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-You may want to take advantage of using virtual environments to isolate your development version of Raven-II from any system wide installed versions, e.g. from ``apt-get install python-Raven-II``. There are two leading virtual environment tools, `virtualenv <https://virtualenv.pypa.io>`_ and `conda <http://conda.pydata.org/>`_. Conda has the advantage that all software installs are binary and that you can easily switch between python versions. Here is an example of using conda to create two development virtual environments, one for python 2.7 and one for python 3.5::
+**Windows and Mac OS X**:
 
-  $ conda create -n Raven-II-dev-py27 python=2.7 mpmath
-  $ conda create -n Raven-II-dev-py35 python=3.5 mpmath
+A docker container will be coming later this year to facilitate development in these environments. (You can look at the early container at abrahq/raven_dev)
 
-You now have two environments that you can use for testing your development copy of Raven-II. For example, clone your Raven-II fork from Github::
+# Workflow process
 
-  $ git clone git@github.com:<your-github-username>/raven2.git
-  $ cd raven2
+## Pick an issue to fix or develop a new feature
 
-Now activate the Python 2.7 environment::
+### Issues
+There is a list of open issues in the [issues tab](https://github.com/uw-biorobotics/raven2/issues). If you find another issue, open a claim on the issue page before addressing it so that people can find it.
 
-  $ source activate Raven-II-dev-py27
+### Features
+The Raven-II is a development platform so this is where we expect to see the most contributions. Features should be new, not block the control loop from running in real time, and help other users of the Raven-II platform.
 
-Note that on Windows ``source`` is not required in the command. And run the Raven-II tests::
-
-  (Raven-II-dev-py27)$ bin/test 
-
-After the tests run, then try the tests in the Python 3.5 environment::
-
-  (Raven-II-dev-py27)$ source deactivate
-  $ source activate Raven-II-dev-py35
-  (Raven-II-dev-py35)$ bin/test
-
-You can also install Raven-II into the environment if you wish (so you can use the development version from any location on your filesystem)::
-
-  (Raven-II-dev-py35)$ python setup.py install
-
-If you prefer virtualenv, the process is similar, except the switch between Python 2 and 3 isn't as simple.
-
-
-Workflow process
-================
-
-Pick an issue to fix
---------------------
-
-The best way to start with the main code base is to fix some existing bugs. Peruse the `Easy to fix issues`_ in the issue tracker and see if one interests you. If you'd like to try to fix it, then create a message in the issue saying that you'd like to work on it. If it isn't clear how to fix it, ask for suggestions on how to do it in the issue itself, on the `mailing list`_, or on `Gitter uw-biorobotics/raven2`_.
-
-Raven-II's code is organized into Python packages and modules. The core code is in the ``Raven-II/core`` directory and other packages in the Raven-II directory have more specific code, for example ``Raven-II/printing`` handles how Raven-II objects are printed to the terminal, in IPython notebooks, or in our web applications.
-
-If you are looking for a somewhat larger project to implement, check out the Project General Ideas page. This page is a collection of projects that contributors have come up with but have not yet had the time or opportunity to implement themselves.
-
-Create an issue if there isn't one for what you want to do.
-
-Create a new branch
--------------------
+## Create a new branch
 
 Typically, you will create a new branch to begin work on a new issue. Also pull request related with them.
 See the next section for naming branches.
 
-To create and checkout (that is, make it the working branch) a new branch, say `1234_sequences` ::
+To create and checkout (that is, make it the working branch) a new branch, say `issue/11`:
 
-    $ git branch 1234_sequences
-    $ git checkout 1234_sequences
+    $ git branch issue/11
+    $ git checkout issue/11
 
-or in one command using ::
+or in one command using :1
 
-    $ git checkout -b 1234_sequences
+    $ git checkout -b issue/11
 
-To view all branches, with your current branch highlighted, type::
+To view all branches, with your current branch highlighted, type:
 
     $ git branch
 
 And remember, **never type the following commands in master**: `git merge`, `git commit`, `git rebase`.
 
-Branch names
-~~~~~~~~~~~~
+### Branch names
 
 * Briefly describe the topic of the patch or pull request.
-* Include the issue number if you know it, e.g. `1234_sequences` if the branch fixes issue 1234. 
+* Include the issue number if you know it. (e.x. `issue/11` if the branch fixes issue 11 or `feature/control_10kHz` might define a new control loop that runs at 10kHz instead of 1kHz.)
 
-Modify code
------------
+## Modify code
 
 Do not forget that all new functionality should be tested, and all new methods, functions, and classes should have doctests showing how to use them.
 
@@ -496,62 +431,28 @@ Keep in mind, doctests are *not* tests. Think of them as examples that happen to
 In particular, we should be able to change or delete any doctest at any time if it makes the docstring better to understand.
 
 
-Be sure that all tests of raven2_ pass
--------------------------------------
+Be sure that all tests of [raven_2](https://github.com/uw-biorobotics/raven2) pass.
+(A testing document is in the works)
 
-To ensure everything stays in shape, let’s see if all tests pass::
+Remember to use `clang-format` and `cpplint_raven.py` after making any changes.
 
-    $ ./bin/test
-    $ ./bin/doctest
+## Commit the changes
 
-Each command will show a *DO NOT COMMIT* message if any of the tests it runs does not pass.
-
-bin/test and bin/doctest do fast tests (those that take seconds). You'll want to run them whenever your code is supposed to work and not break anything.
-
-You can also run ``bin/test --slow``, to run the slow tests (those that may
-take minutes each).
-
-Code quality (unwanted spaces and indents) are checked by *./bin/test* utilities too. But you can separately run this test with the help of this command::
-
-    $ ./bin/test quality
-
-If you have trailing whitespace it will show errors. This one will fix unwanted spaces.
-
-    $ ./bin/strip_whitespace <file>
-
-If you want to test only one set of tests try::
-
-    $ ./bin/test Raven-II/concrete/tests/test_products.py
-
-But remember that all tests should pass before committing.
-
-Note that all tests will be run when you make your pull request automatically
-by Travis CI, so do not worry too much about running every possible test. You
-can usually just run::
-
-    $ ./bin/test mod
-    $ ./bin/doctest mod
-
-where ``mod`` is the name of the module that you modified.
-
-Commit the changes
-------------------
-
-You can check what files are changed::
+You can check what files are changed:
 
     $ git status
 
-Add new files to the index if necessary::
+Add new files to the index if necessary:
 
     $ git add new_file.py
 
-Check total changes::
+Check total changes:
 
     $ git diff
 
 You are ready to commit changes locally. A commit also contains a `commit
 message` which describes it.  See the next section for guidelines on writing
-good commit messages. Type::
+good commit messages. Type:
 
     $ git commit
 
@@ -560,24 +461,22 @@ can change what editor pops up by changing the `$EDITOR` shell variable.
 
 Also with the help of option `-a` you can tell the command `commit` to automatically stage files
 that have been modified and deleted, but new files you have not told git about will not be
-affected, e.g.,::
+affected, e.x.,:
 
     $ git commit -a
 
-If you want to stage only part of your changes, you can use the interactive commit feature.  Just type::
+If you want to stage only part of your changes, you can use the interactive commit feature.  Just type:
 
     $ git commit --interactive
 
 and choose the changes you want in the resulting interface.
 
-Writing commit messages
-~~~~~~~~~~~~~~~~~~~~~~~
+### Writing commit messages
 
 The commit message has two parts: a title (first line) and the body. The two
 are separated by a blank line.
 
-Title (summary)
-"""""""""""""""
+**Title (summary)**
 
 Commit message titles summarise what the commit does.
 Tools like ``git shortlog`` or even GitHub only show the first line of the commit by
@@ -602,8 +501,7 @@ Try to avoid short commit messages, like "Fix", and commit messages that give
 no context, like "Found the bug".  When in doubt, a longer commit message is
 probably better than a short one.
 
-Body
-""""
+**Body**
 
 Commit messages are intended for human readers, both for people who will be reviewing
 your code right now, and for people who might come across your commit in the future
@@ -624,13 +522,9 @@ understand your commit here, if necessary.
 * Feel free to use Unicode characters, such as output from the Raven-II Unicode pretty printer.
 * Use plain English
 
-Example of a good commit message
-""""""""""""""""""""""""""""""""
+**Example of a good commit message**
 
-Here is an example commit message (from the commit
-`[bf0e81e12a2f75711c30f0788daf4e58f72b2a41]
-<https://github.com/uw-biorobotics/raven2/commit/bf0e81e12a2f75711c30f0788daf4e58f72b2a41>`_,
-which is part of the Raven-II history)::
+Here is an example commit message (from the commit from the [sympy project](https://github.com/sympy/sympy))::
 
     integrals: Improved speed of heurisch() and revised tests
 
@@ -644,7 +538,7 @@ which is part of the Raven-II history)::
 
     Example:
 
-    In [1]: from Raven-II.integrals.heurisch import heurisch
+    In [1]: from sympy.integrals.heurisch import heurisch
 
     In [2]: f = (1 + x + x*exp(x))*(x + log(x) + exp(x) - 1)/(x + log(x) + exp(x))**2/x
 
@@ -663,36 +557,27 @@ which is part of the Raven-II history)::
 
 
 
-Create a patch file or pull request for GitHub
-----------------------------------------------
+## Create a patch file or pull request for GitHub
 
 Be sure that you are in your own branch, and run::
 
-    $ git push github 1234_sequences
+    $ git push github issue/11
 
 This will send your local changes to your fork of the Raven-II repository.
 Then navigate to your repository with the changes you want someone else to pull:
 
-    https://github.com/mynick/Raven-II
+    https://github.com/mynick/raven2
 
 Select branch, and press the `Pull Request` button.
-
-    [[img/dev-guide-pull-1-2.png]]
-
 After pressing the `Pull Request` button, you are presented with a preview page containing
 * a textbox for the **title**
 * a textbox for the **description**, also referred to as the opening paragraph (OP)
 * the commits that are included
 
-    [[img/dev-guide-pull-2.png]]
-
 The title and description may already have been pre-filled but they can be changed (see 
 `Writing pull request title and description`_). 
 Markdown is supported in the description, so you
 can embed images or use preformatted text blocks.
-
-    [[img/dev-guide-pull-3.png]]
-
 You can double check that you are committing the right changes by
 * switching to the `Commits` tab to see which commits are included (sometimes unintended commits can be caught this way)
 * switching to the `Files Changed` tab to review the diff of all changes
@@ -703,10 +588,7 @@ you’re taken to the main pull request discussion and review page. Additionally
 If there isn't an issue that the pull request addresses, one should be created so even if the 
 pull request gets closed there is a redundant reference to it in the issues.
 
-See also `Update your pull request`_
-
-Writing pull request title and description
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+### Writing pull request title and description
 
 You might feel that all your documentation work is done if you have made good commit messages.
 But a good title and description will help in the review process.
@@ -721,30 +603,27 @@ The description (also called the OP or Opening Paragraph) is a good place to:
 
 * show what you have done, perhaps comparing output from master with the output after your changes
 * refer to the issue that was addressed like "#1234"; that format will automatically create a link to the corresponding issue or pull request, e.g. "This is similar to the problem in issue #1234...". This format also works in the discussion section of the pull request.
-* use phrases like "closes #1234" or "fixed #1234" (or similar that `follow the auto-close syntax <https://help.github.com/articles/closing-issues-via-commit-messages>`_ and are also `discussed here <https://github.com/blog/1506-closing-issues-via-pull-requests>`_) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request. A `quick guide <https://github.com/uw-biorobotics/raven2/wiki/Issue-PR-Autoclosing-syntax>`_ to valid and invalid syntax is available.
+* use phrases like "closes #1234" or "fixed #1234" (or similar that [follow the auto-close syntax] (https://help.github.com/articles/closing-issues-via-commit-messages) and are also [discussed here] (https://github.com/blog/1506-closing-issues-via-pull-requests)) then those other issues or pull requests will be closed when your pull request is merged. Note: this syntax does not work in the discussion of the pull request.
 
-See also `github's own guidelines for pull requests <https://github.com/blog/1943-how-to-write-the-perfect-pull-request>`_
+See also [github's own guidelines for pull requests](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
 
-
-Update your pull request
-------------------------
+### Update your pull request
 
 If you need to make changes to a pull request there is no need to close it.
 The best way to make a change is to add a new commit in your local repository
-and simply repeat push command::
+and simply repeat push command:
 
     $ git commit
     $ git push github 1234_sequences
 
 Note that if you do any rebasing or in any way edit your commit history, you will have to add
-the `-f` (force) option to the push command for it to work::
+the `-f` (force) option to the push command for it to work:
 
     $ git push -f github
 
 You don't need to do this if you merge, which is the recommended way.
 
-Synchronize with master `uw-biorobotics/raven2`
--------------------------------------
+### Synchronize with master `uw-biorobotics/raven2`
 
 Sometimes, you may need to merge your branch with the upstream master. Usually
 you don't need to do this, but you may need to if
@@ -772,19 +651,19 @@ local git repository::
 
     A---B---C        master
 
-Then we have divergent branch `1234_sequences`::
+Then we have divergent branch `issue/11`::
 
 
     A---B---C           master
              \
-              a---b     1234_sequences
+              a---b     issue/11
 
 In the meantime the remote `uw-biorobotics/raven2` master repository was updated too::
 
     A---B---C---D       origin/master
     A---B---C           master
              \
-              a---b     1234_sequences
+              a---b     issue/11
 
 There are basically two ways to get up to date with a changed master: merging
 and rebasing. **In general, rebasing should only be used before you make a pull
@@ -792,32 +671,30 @@ request to Raven-II. Once the pull request is made your code is considered publi
 and the history should not be changed through rebasing. See below for the
 reasons for this.**
 
-Merging
-~~~~~~~
+### Merging
 
 Merging creates a special commit, called a "merge commit", that joins your
-branch and master together::
+branch and master together:
 
     A---B---C------D       origin/master
              \      \
               \      M     merge
                \    /
-                a--b       1234_sequences
+                a--b       issue/11
 
 
 Note that the commits ``A``, ``B``, ``C``, and ``D`` from master and the
-commits ``a`` and ``b`` from ``1234_sequences`` remain unchanged. Only the new
-commit, ``M``, is added to ``1234_sequences``, which merges in the new commit
+commits ``a`` and ``b`` from ``issue/11`` remain unchanged. Only the new
+commit, ``M``, is added to ``issue/11``, which merges in the new commit
 branch from master.
 
-Rebasing
-~~~~~~~~
+### Rebasing
 
-Rebasing essentially takes the commits from ``1234_sequences`` and reapplies
+Rebasing essentially takes the commits from ``issue/11`` and reapplies
 them on the latest master, so that it is as if you had made them from the
 latest version of that branch instead. Since these commits have a different
 history, they are different (they will have different SHA1 hashes, and will
-often have different content)::
+often have different content):
 
     A---B---C---D---a'---b' origin/master
 
@@ -825,23 +702,22 @@ Rebasing is required if you want to edit your commit history (e.g., squash
 commits, edit commit messages, remove unnecessary commits). **In general, if
 you want to rebase you should only rebase before you submit a pull request.**
 
-How to merge
-~~~~~~~~~~~~
+### How to merge
 
-First merge your local repository with the remote::
+First merge your local repository with the remote:
 
     $ git checkout master
     $ git pull
 
-This results in::
+This results in:
 
     A---B---C---D       master
              \
-              a---b     1234_sequences
+              a---b     issue/11
 
-Then merge your `1234_sequences` branch from `1234_sequences`::
+Then merge your `issue/11` branch from `issue/11`::
 
-    $ git checkout 1234_sequences
+    $ git checkout issue/11
     $ git merge master
 
 If the last command tells you that conflicts must be solved for a few indicated files.
@@ -850,12 +726,13 @@ If that's the case then the marks **>>>** and **<<<** will appear at those files
 code with **>>>** and **<<<** around it to what it should be.
 You must manually remove useless pieces, and leave only new changes from your branch.
 
-Then be sure that all tests pass::
+The best way to accomplish this is to use:
 
-    $ ./bin/test
-    $ ./bin/doctest
+    $ git mergetool
 
-and commit::
+Then be sure that all tests pass!
+
+Then commit:
 
     $ git commit
 
@@ -863,10 +740,9 @@ So the result will be like that (automatic merging `c`)::
 
     A---B---C-------D     master
              \       \
-              a---b---M   1234_sequences
+              a---b---M   issue/11
 
-How to rebase
-~~~~~~~~~~~~~
+### How to rebase
 
 **If you have already made a pull request, please merge instead of rebasing.**
 
@@ -874,9 +750,9 @@ The final aim, that we want to obtain is::
 
     A---B---C---D           master
                  \
-                  a---b     1234_sequences
+                  a---b     issue/11
 
-The way to do it is first of all to merge local repository with the remote `uw-biorobotics/raven2`::
+The way to do it is first of all to merge local repository with the remote `uw-biorobotics/raven2`:
 
     $ git checkout master
     $ git pull
@@ -885,31 +761,31 @@ So we obtain::
 
     A---B---C---D       master
              \
-              a---b     1234_sequences
+              a---b     issue/11
 
 Then::
 
-    $ git checkout 1234_sequences
+    $ git checkout issue/11
     $ git rebase master
 
 Note that this last one will require you to fix some merge conflicts if there are changes
-to the same file in ``master`` and ``1234_sequences``. Open the file that it tells you is wrong,
+to the same file in ``master`` and ``issue/11``. Open the file that it tells you is wrong,
 fix the code with **>>>** and **<<<** around it to what it should be.
 
-Then be sure that all tests pass::
+The best way to accomplish this is to use:
 
-    $ ./bin/test
-    $ ./bin/doctest
+    $ git mergetool
 
-Then do::
+Then be sure that all tests pass!
+
+Then do:
 
     $ git add Raven-II/matrices/your_conflict_file
     $ git rebase --continue
 
 (git rebase will also guide you in this).
 
-Merging vs Rebasing
-~~~~~~~~~~~~~~~~~~~
+### Merging vs Rebasing
 
 It is important to note that since rebase rewrites history, it is possible to
 lose data, and it makes it harder for people reviewing your code, because they
@@ -938,8 +814,7 @@ all merge conflict resolution information, which is another advantage over
 rebasing (all merge conflict resolutions when rebasing are "sifted" into the
 commits that caused them, making them invisible).
 
-Changing of commit messages
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+### Changing of commit messages
 
 The only time when it is recommended to rebase instead of merge is when you
 need to edit your commit messages, or remove unnecessary commits.
@@ -985,27 +860,27 @@ just delete the line with the commit.
 To edit a commit, change *pick* to *edit*.
 
 After that, git will drop you back into your editor for every commit you want to reword,
-and into the shell for every commit you wanted to edit::
+and into the shell for every commit you wanted to edit:
 
     $ (Change the commit in any way you like.)
     $ git commit --amend -m "your new message"
     $ git rebase --continue
 
-For commits that you want to edit, it will stop. You can then do::
+For commits that you want to edit, it will stop. You can then do:
 
     $ git reset --mixed HEAD^
 
 This will "uncommit" all the changes from the commit. You can then recommit
-them however you want. When you are done, remember to do::
+them however you want. When you are done, remember to do:
 
     $ git rebase --continue
 
 Most of this sequence will be explained to you by the output of the various commands of git.
-Continue until it says: ::
+Continue until it says:
 
     Successfully rebased and updated refs/heads/master.
 
-If at any point you want to abort the rebase, do::
+If at any point you want to abort the rebase, do:
 
    $ git rebase --abort
 
@@ -1013,8 +888,8 @@ If at any point you want to abort the rebase, do::
 changes you have. If you want to save your uncommitted changes, run ``git
 stash`` first, and then run ``git stash pop`` when you are done.
 
-Reviewing patches
-=================
+## Reviewing patches
+
 Coding's only half the battle in software development: our code also has to be
 thoroughly reviewed before release. Reviewers thus are an integral part of the
 development process. Note that you do *not* have to have any special pull
@@ -1022,25 +897,22 @@ or other privileges to review patches: anyone with Python on his/her computer
 can review.
 
 Pull requests (the preferred avenue for patches) for Raven-II are located
-`here <https://github.com/uw-biorobotics/raven2/pulls>`_. Feel free to view any open
+[here](https://github.com/uw-biorobotics/raven2/pulls). Feel free to view any open
 pull request. Each contains a Discussion section for comments, Commits section
 for viewing the author's commit files and documentation, and Diff section for
 viewing all the changes in code. To browse the raw code files for a commit, select
 a commit in the Commits section and click on the "View file" link to view a file.
 
-Based on your level of expertise, there are two ways to participate in the
-review process: manually running tests and using Raven-II-bot. Whichever option
-you choose, you should also make sure that the committed code complies with
-the [[Writing documentation]] guidelines.
+If you wish to help in the review process, you can download the patch and then try to run the different commands in the test document. 
 
 In the Discussion section, you can add a comment at the end of the list, or you can click on individual lines of code and add a comment there.
 Note that line comments tend to become invisible as amendments to the pull request change or remove the lines. The comments are not lost, just a mouse click away, but will not be readily visible anymore.
 
 When discussing patches, be polite and stick to the point of the patch.
-GitHub has published `an excellent set of guidelines for pull requests <https://github.com/blog/1943-how-to-write-the-perfect-pull-request>`_; it is recommended reading for reviewers as well as coders.
+GitHub has published [an excellent set of guidelines for pull requests](https://github.com/blog/1943-how-to-write-the-perfect-pull-request); it is recommended reading for reviewers as well as coders.
 
-Manual testing
---------------
+### Manual testing
+
 If you prefer to test code manually, you will first have to set up your
 environment as described in the Workflow process section. Then, you need to
 obtain the patched files. If you're reviewing a pull request, you should get
@@ -1052,16 +924,10 @@ the git branch of the pull request)::
     $ git fetch <username>
     $ git checkout -b <branchname> <username>/<branchname>
 
-After obtaining the pull request or patch, go to your Raven-II root directory and
-execute::
+Then try and execute the code on a Raven-II. If there are any problems, notify the author in the pull request by commenting.
 
-    $ ./bin/test
-    $ ./bin/doctest
+### Requirements for inclusion
 
-If there are any problems, notify the author in the pull request by commenting.
-
-Requirements for inclusion
---------------------------
 A pull request or patch must meet the following requirements during review
 before being considered as ready for release.
 
@@ -1072,74 +938,4 @@ before being considered as ready for release.
 - The reviews (at least 1) must all be positive.
     - Rationale: We'd like everyone to agree on the merits of the patch.
     - If there are conflicting opinions, the reviewers should reach a consensus.
-- The patch must have been posted for at least 24 hours.
-    - Rationale: This gives a chance for everyone to look at the patch.
 
-
-FAQ
-===
-
-1.Where can I find Raven-II video tutorials  to get familiar using the software.
-
-Ans: Visit `wiki/introduction-to-contributing <https://github.com/uw-biorobotics/raven2/wiki/introduction-to-contributing#get-familiar-using-the-software>`_ .You can use any python debuggers like : PuDB, winpdb , pdb or any other, according to your convenience.
-
-2.How can I use Raven-II git version directly ?
-
-Ans : Open your terminal::
-
-      $ git clone https://github.com/uw-biorobotics/raven2.git
-      $ cd Raven-II
-      $ bin/isympy 
-         (or)
-      $ python setupegg.py develop
-         (or)
-      $ python
-      >>> import Raven-II
-
-3.How can I test Raven-II locally?
-
-Ans:
-
-- To test whole codebase use this, in side the folder::
-
-       $ bin/test
-
-
-- To test specific test file run::
-
-        $ bin/test Raven-II/module_name/tests/test_file_name
-
-
-References
-==========
-.. .. rubric:: Footnotes
-This page is based upon present raven2_ pages [2-6], GitHub help [8-9], [11-12] and inspired
-by Sage guide [10]:
-
-.. [1] http://lkml.org/lkml/2000/8/25/132
-.. [2] http://docs.Raven-II.org/dev/Raven-II-patches-tutorial.html#quick-start
-.. [3] http://Raven-II.org/development.html
-.. [4] https://github.com/uw-biorobotics/raven2/wiki
-.. [5] https://github.com/uw-biorobotics/raven2/wiki/Pushing-patches
-.. [6] https://github.com/uw-biorobotics/raven2/wiki/Getting-the-bleeding-edge
-.. [7] https://github.com/uw-biorobotics/raven2/wiki/Git-hg-rosetta-stone
-.. [8] http://help.github.com/pull-requests/
-.. [9] http://help.github.com/fork-a-repo/
-.. [10] http://sagemath.org/doc/developer/
-.. [11] http://help.github.com/linux-set-up-git/
-.. [12] http://help.github.com/troubleshooting-ssh/
-
-
-
-
-.. _raven2:          https://github.com/uw-biorobotics/raven2
-.. _issues:         https://github.com/uw-biorobotics/raven2/issues
-.. _`mailing list`:    "  "
-.. _sympy@googlegroups.com:             "  "
-.. _LICENSE:            https://github.com/uw-biorobotics/raven2/blob/master/LICENSE
-.. _`New GNU License`:    https://www.gnu.org/licenses/gpl-3.0.en.html
-.. _GitHub:             https://github.com/
-.. _sympy/Raven-II:        https://github.com/uw-biorobotics/raven2
-.. _`gitter uw-biorobotics/raven2`:        "  "
-.. _`#Raven-II at freenode`:                 "   "
-.. _kdiff3          http://kdiff3.sourceforge.net
