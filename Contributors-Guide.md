@@ -91,15 +91,15 @@ When naming objects, names should identify what a function does in as simple a w
 
 ### Clang Setup (linux)
 
- * Install **clang_format**:
+Install **clang_format**:
 
     $ sudo apt-get install -y clang-format-3.6
 
- * Then symlink or copy in the root of your project directory the file ``.clang_format``, located in this repo. For example, place it on your computer here:
+Then symlink or copy in the root of your project directory the file ``.clang_format``, located in this repo. For example, place it on your computer here:
 
     /opt/raven_2/raven_ros/raven_2/.clang_format
 
- * Now any file inside your project directory will be formatted with the Raven whitespace conventions.
+Now any file inside your project directory will be formatted with the Raven whitespace conventions.
 
 > **Note: clang makes changes to your files and while it is highly unlikely these changes will affect code execution behavior, this cannot be guaranteed**
 
@@ -179,31 +179,32 @@ The second should define the file. It should include sections on:
 * `\ingroup` - what group is this file a part of (should generally be part of control in master)
 
 **Example**
-    ``/** \file  grav_comp.cpp
-     *
-     *  \brief Functions for calculating gravity torques
-     *
-     *  \desc  These functions will calculate gravity loads on each of the first 3 DOFs with predefined mass properties.
-     *         However, arbitrary gravity vectors can be specified in the currParams data structure, which are then
-     *         used in these calculations.
-     *
-     *  \fn    These are the 3 functions in grav_comp.cpp file. 
-     *         Functions marked with "*" are called explicitly from other files.
-     *             (1) getCurrentG
-     *        *(2) getGravityTorque         :uses (1)(3)
-     *             (3) getMotorTorqueFromJointTorque
-     * 
-     *  \log   Re-written March 2013 by Andy Lewis and Hawkeye King
-     *         Equations re-derived for UW Kinematics formulations for Raven II
-     *         See Andy's MS thesis or ICRA '14 paper for technical details.
-     * 
-     *  \author Hawkeye King
-     *          Andrew Lewis
-     *
-     *  \date February 2013
-     *
-     *  \ingroup control
-     */``
+
+> `/** \file  grav_comp.cpp`
+> `*`
+> `*  \brief Functions for calculating gravity torques`
+> `*`
+> `*  \desc  These functions will calculate gravity loads on each of the first 3 DOFs with predefined mass properties.`
+> `*         However, arbitrary gravity vectors can be specified in the currParams data structure, which are then`
+> `*         used in these calculations.`
+> `*`
+> `*  \fn    These are the 3 functions in grav_comp.cpp file. `
+> `*         Functions marked with "*" are called explicitly from other files.`
+> `*             (1) getCurrentG`
+> `*        *(2) getGravityTorque         :uses (1)(3)`
+> `*             (3) getMotorTorqueFromJointTorque`
+> `* `
+> `*  \log   Re-written March 2013 by Andy Lewis and Hawkeye King`
+> `*         Equations re-derived for UW Kinematics formulations for `Raven II
+> `*         See Andy's MS thesis or ICRA '14 paper for technical `details.
+> `* `
+> `*  \author Hawkeye King`
+> `*          Andrew Lewis`
+> `*`
+> `*  \date February 2013`
+> `*`
+> `*  \ingroup control`
+> `*/`
 
 
 ### Functions
@@ -211,16 +212,17 @@ The second should define the file. It should include sections on:
 * The first line should define the function name
 * `\brief` - defines what the function does
 * `\param` - one line for each parameter and what the value means in english
-* `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference) 
-    ``/**
-     * getCurrentG()
-     * \brief Return the current gravity vector from whatever power knows it.
-     *
-     * \param device   the robot device that needs gravity compensation
-     * \param m        the current mechanism (arm) being compensated
-     *
-     * \return gravity vector in m/s^2
-     */``
+* `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference)
+
+> `/**`
+> `* getCurrentG()`
+> `* \brief Return the current gravity vector from whatever power knows `it.
+> `*`
+> `* \param device   the robot device that needs gravity compensation`
+> `* \param m        the current mechanism (arm) being compensated`
+> `*`
+> `* \return gravity vector in m/s^2`
+> `*/` 
 
 # Create your environment
 
