@@ -239,11 +239,11 @@ This is done only once.
 
 Install git via your native package management system:
 
-    ```$ yum install git```
+    $ yum install git
 
 or
 
-    ```$ sudo apt-get install git```
+    $ sudo apt-get install git
 
 **Windows and Mac OS X**:
 
@@ -260,18 +260,18 @@ does rebase" option is disabled in the settings.
 Git tracks who makes each commit by checking the user’s name and email.
 In addition, we use this info to associate your commits with your GitHub account.
 
-To set these, enter the code below, replacing the name and email with your own (`--global` is optional).::
+To set these, enter the code below, replacing the name and email with your own (`--global` is optional).
 
-    ``$ git config --global user.name "Firstname Lastname"``
-    ``$ git config --global user.email "your_email@youremail.com"``
+    $ git config --global user.name "Firstname Lastname"
+    $ git config --global user.email "your_email@youremail.com"
 
 The name should be your actual name, not your GitHub username.
 
-These global options (i.e. applying to all repositories) are placed in `~/.gitconfig`. To edit the file from command line: ::
+These global options (i.e. applying to all repositories) are placed in `~/.gitconfig`. To edit the file from command line: 
 
-    ``$ git config --global --edit``
+    $ git config --global --edit
 
-You can edit this file to add setup colors and some handy shortcuts: ::
+You can edit this file to add setup colors and some handy shortcuts: 
 
     [user]
         name = Firstname Lastname
@@ -316,24 +316,24 @@ It can be convenient in future to tune the bash prompt to display the current gi
 
 The easiest way to do it, is to add the snippet below to your .bashrc or .bash_profile:
 
-    ``PS1="[\u@\h \W\$(git branch 2> /dev/null | grep -e '\* ' | sed 's/^..\(.*\)/{\1}/')]\$ "``
+    PS1="[\u@\h \W\$(git branch 2> /dev/null | grep -e '\* ' | sed 's/^..\(.*\)/{\1}/')]\$ "
 
 But better is to use `git-completion` from the `git` source. This also has the advantage of adding tab completion to just about every git command. It also includes many other useful features, for example,
 promptings. To use `git-completion`, first download the `git` source code (about 27 MiB), then copy
 the file to your profile directory::
 
-    ``$ git clone git://git.kernel.org/pub/scm/git/git.git``
-    ``$ cp git/contrib/completion/git-completion.bash ~/.git-completion.sh``
+    $ git clone git://git.kernel.org/pub/scm/git/git.git
+    $ cp git/contrib/completion/git-completion.bash ~/.git-completion.sh
 
 Read instructions in `~/.git-completion.sh`
 
 Note that if you install git from the package manager in many Linux distros, this file is already installed for you.  You can check if it is installed by seeing if tab completion works on git commands (try, e.g., `git commi<TAB>`, or `git log --st<TAB>`). You can also check if the PS1 commands work by doing something like::
 
-    ``$ PS1='\W $(__git_ps1 "%s")\$ '``
+    $ PS1='\W $(__git_ps1 "%s")\$ '
 
 And your command prompt should change to something like::
 
-    ``Raven-II master$``
+    Raven-II master$
 
 Note, it is important to define your PS1 using single quotes ('), not double quotes ("), or else bash will not update the branch name.
 
@@ -358,12 +358,12 @@ Now you have your own repository for the Raven-II project. If your username in G
 On your machine browse to where you would like to store Raven-II, and clone (download) the latest
 code from Raven-II's original repository:
 
-    ``$ git clone git://github.com/uw-biorobotics/raven2.git``
-    ``$ cd raven2``
+    $ git clone git://github.com/uw-biorobotics/raven2.git
+    $ cd raven2
 
 Then assign your read-and-write repo to a remote called "github":
 
-    ``$ git remote add github git@github.com:mynick/raven2.git``
+    $ git remote add github git@github.com:mynick/raven2.git
 
 
 For more information about GitHub forking and tuning see: [1](http://help.github.com/pull-requests/), [2](http://help.github.com/fork-a-repo/) or [3](http://help.github.com/linux-set-up-git/)
@@ -398,16 +398,16 @@ See the next section for naming branches.
 
 To create and checkout (that is, make it the working branch) a new branch, say `issue/11`:
 
-    ``$ git branch issue/11``
-    ``$ git checkout issue/11``
+    $ git branch issue/11
+    $ git checkout issue/11
 
 or in one command using :1
 
-    ``$ git checkout -b issue/11``
+    $ git checkout -b issue/11
 
 To view all branches, with your current branch highlighted, type:
 
-    ``$ git branch``
+    $ git branch
 
 And remember, **never type the following commands in master**: `git merge`, `git commit`, `git rebase`.
 
@@ -489,10 +489,10 @@ default, so it is important to convey the most important aspects of the commit i
   e.g. ``integrals: Improved speed of heurisch()``
   instead of just ``Improved speed of heurisch()``
   
-    A commit won't always be seen in the context of your branch, so it is often
-    helpful to give each commit some context. This is not required, though, as
-    it is not hard to look at the commit metadata to see what files were
-    modified or at the commit history to see the nearby related commits.
+> A commit won't always be seen in the context of your branch, so it is often
+> helpful to give each commit some context. This is not required, though, as
+> it is not hard to look at the commit metadata to see what files were
+> modified or at the commit history to see the nearby related commits.
 
 Try to avoid short commit messages, like "Fix", and commit messages that give
 no context, like "Found the bug".  When in doubt, a longer commit message is
@@ -625,12 +625,12 @@ You don't need to do this if you merge, which is the recommended way.
 Sometimes, you may need to merge your branch with the upstream master. Usually
 you don't need to do this, but you may need to if
 
-- Someone tells you that your branch needs to be merged because there are
+* Someone tells you that your branch needs to be merged because there are
   merge conflicts.
 
-- Github/Travis tells you that your branch could not be merged.
+* Github/Travis tells you that your branch could not be merged.
 
-- You need some change from master that was made after you started your branch.
+* You need some change from master that was made after you started your branch.
 
 Note, that after cloning a repository, it has a default remote called `origin`
 that points to the `uw-biorobotics/raven2` repository.  And your fork remote named as
@@ -914,12 +914,11 @@ If you prefer to test code manually, you will first have to set up your
 environment as described in the Workflow process section. Then, you need to
 obtain the patched files. If you're reviewing a pull request, you should get
 the requested branch into your Raven-II folder. Go into your folder and execute
-(<username> being the username of the pull requester and <branchname> being
-the git branch of the pull request)::
+("username" being the username of the pull requester and "branchname" being the git branch of the pull request)::
 
-    $ git remote add <username> git://github.com/<username>/raven2.git
-    $ git fetch <username>
-    $ git checkout -b <branchname> <username>/<branchname>
+    $ git remote add "username" git://github.com/"username"/raven2.git
+    $ git fetch "username"
+    $ git checkout -b "branchname" "username"/"branchname"
 
 Then try and execute the code on a Raven-II. If there are any problems, notify the author in the pull request by commenting.
 
