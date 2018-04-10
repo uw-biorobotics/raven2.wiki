@@ -169,7 +169,8 @@ The first should define the copyright, license and warranty rules that apply to 
 
 The second should define the file. It should include sections on:
 * `\file` - file name
-* `\brief` - purpose of tile
+* `\brief` - a one line description of the file
+* `\brief` - a longer description of the file and potentially any algorithms that were used
 * `\fn` - list of functions and where they are referenced in the file
 * `\log` - a log of when changes were made and by whom
 * `\author` - a list of people who have edited the file, sorted by date of persons first change
