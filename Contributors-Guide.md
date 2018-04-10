@@ -170,7 +170,7 @@ The first should define the copyright, license and warranty rules that apply to 
 The second should define the file. It should include sections on:
 * `\file` - file name
 * `\brief` - a one line description of the file
-* `\brief` - a longer description of the file and potentially any algorithms that were used
+* `\desc` - a longer description of the file and potentially any algorithms that were used
 * `\fn` - list of functions and where they are referenced in the file
 * `\log` - a log of when changes were made and by whom
 * `\author` - a list of people who have edited the file, sorted by date of persons first change
@@ -213,7 +213,7 @@ The second should define the file. It should include sections on:
 * The first line should define the function name
 * `\brief` - defines what the function does
 * `\param` - one line for each parameter and what the value means in english
-* `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference)
+* `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change to a variable passed by reference)
 
 ``` C
 /**
