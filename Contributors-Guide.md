@@ -93,11 +93,11 @@ When naming objects, names should identify what a function does in as simple a w
 
  * Install **clang_format**:
 
-   ``$ sudo apt-get install -y clang-format-3.6``
+    $ sudo apt-get install -y clang-format-3.6
 
  * Then symlink or copy in the root of your project directory the file ``.clang_format``, located in this repo. For example, place it on your computer here:
 
-   ``/opt/raven_2/raven_ros/raven_2/.clang_format``
+    /opt/raven_2/raven_ros/raven_2/.clang_format
 
  * Now any file inside your project directory will be formatted with the Raven whitespace conventions.
 
@@ -109,15 +109,15 @@ Open your preferred terminal.
 
 Format single file:
 
-    ``clang-format-3.6 -i -style=file file.cpp``
+    clang-format-3.6 -i -style=file file.cpp
     
 or to output changed file and compare with a diff tool:
 
-    ``clang-format-3.6 -style=file file.cpp > file_clanged.cpp``
+    clang-format-3.6 -style=file file.cpp > file_clanged.cpp
 
 Format entire directory recursively including subfolders:
 
-    ``find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1``
+    find . -name '*.h' -or -name '*.hpp' -or -name '*.cpp' | xargs clang-format-3.6 -i -style=file $1
     
 For more information on Clang, please refer to the [Clang documentation](https://clang.llvm.org/docs/ClangFormatStyleOptions.html).
 
@@ -126,7 +126,7 @@ For more information on Clang, please refer to the [Clang documentation](https:/
 
 Copy in the root of your project directory the file ``cpplint_raven.py``, located in this repo. For example, place it on your computer here:
 
-   ``/opt/raven_2/raven_ros/raven_2/cpplint_raven.py``
+    /opt/raven_2/raven_ros/raven_2/cpplint_raven.py
 
 ### Cpplint Usage
 
@@ -136,15 +136,15 @@ You can run `cpplint` in several ways:
 
 Run on a single file:
 
-    ``python cpplint_raven.py file.cpp 2> file_linted.txt``
+    python cpplint_raven.py file.cpp 2> file_linted.txt
     
 Run on entire directory recursively including subfolders:
 
-    ``python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt``
+    python cpplint_raven.py $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2> cpplint_results.txt
 
 Output a error categorical summary of a project:
 
-    ``python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"``
+    python cpplint_raven.py --counting=detailed $( find . -name \*.h -or -name \*.cpp | grep -vE "^\.\/build\/" ) 2>&1 | grep -e "Category" -e "Total error"
     
 The style guide and cpplint_raven.py are based on those developed by Google. For more information on the lint tool, see message below.
 
@@ -158,7 +158,7 @@ and we welcome patches to improve it.
 The linting tool takes a list of files as input. For full usage instructions,
 please see the output of:
 
-  ``./cpplint_raven.py --help``
+    ./cpplint_raven.py --help
 
 
 ##  Comments
@@ -179,31 +179,32 @@ The second should define the file. It should include sections on:
 * `\ingroup` - what group is this file a part of (should generally be part of control in master)
 
 **Example**
-`/** \file  grav_comp.cpp
- *
- *  \brief Functions for calculating gravity torques
- *
- *  \desc  These functions will calculate gravity loads on each of the first 3 DOFs with predefined mass properties.
- *         However, arbitrary gravity vectors can be specified in the currParams data structure, which are then
- *         used in these calculations.
- *
- *  \fn    These are the 3 functions in grav_comp.cpp file. 
- *         Functions marked with "*" are called explicitly from other files.
- *             (1) getCurrentG
- *        *(2) getGravityTorque         :uses (1)(3)
- *             (3) getMotorTorqueFromJointTorque
- * 
- *  \log   Re-written March 2013 by Andy Lewis and Hawkeye King
- *         Equations re-derived for UW Kinematics formulations for Raven II
- *         See Andy's MS thesis or ICRA '14 paper for technical details.
- * 
- *  \author Hawkeye King
- *          Andrew Lewis
- *
- *  \date February 2013
- *
- *  \ingroup control
- */`
+    ``/** \file  grav_comp.cpp
+     *
+     *  \brief Functions for calculating gravity torques
+     *
+     *  \desc  These functions will calculate gravity loads on each of the first 3 DOFs with predefined mass properties.
+     *         However, arbitrary gravity vectors can be specified in the currParams data structure, which are then
+     *         used in these calculations.
+     *
+     *  \fn    These are the 3 functions in grav_comp.cpp file. 
+     *         Functions marked with "*" are called explicitly from other files.
+     *             (1) getCurrentG
+     *        *(2) getGravityTorque         :uses (1)(3)
+     *             (3) getMotorTorqueFromJointTorque
+     * 
+     *  \log   Re-written March 2013 by Andy Lewis and Hawkeye King
+     *         Equations re-derived for UW Kinematics formulations for Raven II
+     *         See Andy's MS thesis or ICRA '14 paper for technical details.
+     * 
+     *  \author Hawkeye King
+     *          Andrew Lewis
+     *
+     *  \date February 2013
+     *
+     *  \ingroup control
+     */``
+
 
 ### Functions
 
@@ -211,16 +212,15 @@ The second should define the file. It should include sections on:
 * `\brief` - defines what the function does
 * `\param` - one line for each parameter and what the value means in english
 * `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change of a pass by reference) 
-
-`/**
- * getCurrentG()
- * \brief Return the current gravity vector from whatever power knows it.
- *
- * \param device   the robot device that needs gravity compensation
- * \param m        the current mechanism (arm) being compensated
- *
- * \return gravity vector in m/s^2
- */`
+    ``/**
+     * getCurrentG()
+     * \brief Return the current gravity vector from whatever power knows it.
+     *
+     * \param device   the robot device that needs gravity compensation
+     * \param m        the current mechanism (arm) being compensated
+     *
+     * \return gravity vector in m/s^2
+     */``
 
 # Create your environment
 
