@@ -123,7 +123,7 @@ For more information on Clang, please refer to the [Clang documentation](https:/
 
 ### Cpplint Setup
 
-Copy in the root of your project directory the file ``cpplint_raven.py``, located in this repo. For example, place it on your computer here:
+Copy  the file ``cpplint_raven.py``, located in this repo to the root of your project directory. For example, place it on your computer here:
 
     /opt/raven_2/raven_ros/raven_2/cpplint_raven.py
 
@@ -160,13 +160,13 @@ please see the output of:
 
 ##  Comments
 
-###  Files
+###  File header blocks
 
 All files should have two block comments at the top.
 
-The first should define the copyright, license and warranty rules that apply to all files.
+The first should define the copyright, license and warranty rules that apply to all files.  Copy this from existing up-to-date .cpp files.
 
-The second should define the file. It should include sections on:
+The second should define the file. It should include sections in the comment which contain the following tags:
 * `\file` - file name
 * `\brief` - a one line description of the file
 * `\desc` - a longer description of the file and potentially any algorithms that were used
@@ -175,6 +175,8 @@ The second should define the file. It should include sections on:
 * `\author` - a list of people who have edited the file, sorted by date of persons first change
 * `\data` - date the file was created
 * `\ingroup` - what group is this file a part of (should generally be part of control in master)
+
+These tags are used by Doxygen for automatic generation of documentation.
 
 **Example**
 
@@ -208,11 +210,14 @@ The second should define the file. It should include sections on:
 
 
 ### Functions
+Doxygen tags are also needed in an initial multi-line comment inside each function:
 
 * The first line should define the function name
 * `\brief` - defines what the function does
 * `\param` - one line for each parameter and what the value means in english
 * `\return` - one line for each parameter returned and what the value means in english (should include values returned from a return statement or a change to a variable passed by reference)
+
+**Example**
 
 ``` C
 /**
@@ -226,10 +231,10 @@ The second should define the file. It should include sections on:
 */
 ```
 
-# Create your environment
+# Getting Started: Create your environment
 
 The first step to contributing to the code base is creating your development environment.
-This is done only once.
+This is done only once.   
 
 ## Set up git
 
@@ -247,7 +252,7 @@ or
 
 **Windows and Mac OS X**:
 
-The easiest way to get git is to download GitHub's software, 
+The easiest way to get `git` is to download GitHub's software, 
 which will install git, and also provide a nice GUI (this tutorial will be based on the command line interface). 
 Note, you may need to go into the GitHub preferences and choose the "Install Command Line Tools" option to
 get git installed into the terminal.
@@ -265,7 +270,13 @@ To set these, enter the code below, replacing the name and email with your own (
     $ git config --global user.name "Firstname Lastname"
     $ git config --global user.email "your_email@youremail.com"
 
-The name should be your actual name, not your GitHub username.
+The name should be your actual name, not your GitHub username (and keep the quotation marks!).
+
+Sometimes git will open an editor for you to input or modify information.  To set your editor preference:
+
+   $ git config --global core.editor "XXXX"
+
+where XXXX is your favorite text editor. 
 
 These global options (i.e. applying to all repositories) are placed in `~/.gitconfig`. To edit the file from command line: 
 
