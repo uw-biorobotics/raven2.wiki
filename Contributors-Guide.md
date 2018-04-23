@@ -4,17 +4,18 @@
 
 In [raven-II](https://github.com/uw-biorobotics/raven2) we encourage collaborative work.
 
-Everyone is welcome to join and to implement new feature, fix some bug, give
+Everyone is welcome to join and to implement a  new feature, fix  bugs, give
 general advice, etc. Also, we try to discuss everything and to review each
 other's work so that many eyes can see more thus raising the quality.
 
 As some of you already know, software development is not just coding. Many
-non-coding tasks have to be done in order to produce *good* code. For
+software engineering tasks have to be done in order to produce *good* code. For
 example: setting up infrastructure, designing, testing, documenting,
 assisting new developers (we are doing it here), and of course programming.
 
 But even programming is not all about writing the code, it is about writing the
-code *and* preparing it so that the code can be included in the project.
+code *and* preparing it so that the code can be understood and maintained by 
+others and included in the project.
 
 Both producing the code and bringing it to the project are important parts of
 the game -- without the code there is nothing to bring in, and having the code
@@ -25,41 +26,38 @@ successful projects like Linux, Python, SAGE and many more. In short, each
 change is first reviewed by other developers and only when it is approved
 is the code pushed in.
 
-Like it takes effort to write good and clear code, reviewing other's work needs
-effort too. There are good practices how to do this so that reviewing is fun
-for both the author and the reviewer. We try to follow these good practices.
+Just it takes effort to write good and clear code, reviewing other's work needs
+effort too. There are best practices we try to follow  so that reviewing is fun and effective
+for both the author and the reviewer. 
+
+
+A developer makes a "pull request"  when they have completed and initially tested a modification to 
+a branch of the code (a pull request could also be made from a forked version of the project).  
+The request goes to project maintainers who then review the changes and can make comments in return, 
+and when satisfied can merge the changes into a main or pre-release branch. 
 
 Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterity.com) or the [BioRobotics Lab](http://brl.ee.washington.edu)
 
 # How to contribute to the code base
 
-License: GNU LESSER GENERAL PUBLIC LICENSE v3.0 (see the LICENSE file for details) covers all files in the Raven-II repository unless stated otherwise.
-By submitting your patch, you are agreeing to let your work be licensed under this.
+## License
 
-There are a few ways to create and send a patch.
+By submitting your change (e.g. patch or pull request), you agree to let your work be licensed the.
+ GNU LESSER GENERAL PUBLIC LICENSE v3.0 (see the LICENSE file for details) covers all files in the Raven-II repository unless stated otherwise.
+ 
+Then send a GitHub pull request against the repository. We'll review it and push it in. 
 
-The best way is to send a GitHub pull request against the repository. We'll review it and push it in.
-The GitHub pull request is the preferred method, because it makes it easy for us to review and push the code in.
+The basic work-flow  is a follows:
 
-More quickly, but not convenient for reviewing and merging, is to create a patch-file using git alone.
-This way can be used if the patch has a high-priority or is significant, only one or two files are
-involved, or you don't have enough time to use the preferred method.
-
-Although we are grateful for any improvements of Raven-II, we strongly recommend you submit your patches as
-pull requests: this will greatly speed up the processing of the patch and ensure that it doesn't get
-forgotten due to inactivity.
-
-The basic work-flow for both variants is a follows:
-
-1. Create your environment, if it was not created earlier.
+1. Create your git environment, if it was not created earlier.
 2. Pick an issue to fix or a feature to add.
-3. Create a new branch.
+3. Create a new branch from the branch which your change is targeting.
 4. Modify code and/or create tests of it.
 5. Be sure that all tests of Raven-II pass. (Testing document in the works)
 6. Only then commit the changes.
-7. Create a patch file or pull request for GitHub.
+7. Create a  pull request on GitHub.
 
-After you've submitted your patch, it will be reviewed by reviewers.
+After you've submitted your pull request, it will be reviewed by reviewers.
 They may request you to make changes, in which case you may need to:
 
 * Update your pull request
@@ -74,17 +72,18 @@ conventions in Raven-II.
 
 Much of the Raven code was developed before determining a style guide and therefore many older files are not congruent with the guidlines specified in this repository. Updating the old files may be the subject of future work, but for now we advise all new files follow the conventions detailed here.
 
-Two files for ensuring code compliance with common Raven style conventions: 
+Two files in this repo exist for ensuring code compliance with common Raven style conventions: 
 
-* .clang_format -- configuration file used by Clang to clean up whitespace errors
+* .clang_format -- configuration file used by [Clang](http://clang.llvm.org/docs/ClangFormat.html) to clean up whitespace errors
 
 * cpplint_raven.py -- python script to detect code style errors 
 
-When naming objects, names should identify what a function does in as simple a way as possible. It is acceptable to abbreviate words in cases where it is obvious (e.x. gravity -> grav). Other naming conventions:
+When naming objects, names should identify what a function, class, or variable does in as simple a way as possible. Only abbreviate words in cases where it is very obvious (e.x. amp for Ampere). 
+Other naming conventions:
 
 * functions should be named using lowerCamelCase ( e.x. void someFunctionForFun (void) )
 
-* file names should be lower case with _ separating words (e.x. grav_comp.cpp)
+* file names should be lower case without spaces (use  _ for separating words (e.x. grav_comp.cpp))
 
 * variables currently don't have a standard naming convention.
 
