@@ -16,7 +16,7 @@ As already said above, we review changes. This idea was borrowed from successful
 
 Just like it takes effort to write good and clear code, reviewing other's work needs effort too. There are best practices we try to follow  so that reviewing is fun and effective for both the author and the reviewer. 
 
-Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterity.com) or the [BioRobotics Lab](http://brl.ee.washington.edu)
+Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterity.com) and the [BioRobotics Lab](http://brl.ee.washington.edu)
 
 # How to contribute to the code base
  
