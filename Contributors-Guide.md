@@ -20,7 +20,7 @@ Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterit
 
 # How to contribute to the code base
  
-Your first step will be to find an issue to fix or a feature to add.  You then make a "pull request" when they have completed and initially tested a modification to a branch of the code (a pull request could also be made from a forked version of the project). The request goes to project maintainers who then review the changes and can make comments in return, and when satisfied can merge the changes into a main or pre-release branch. hen send a GitHub pull request against the repository. We'll review it and push it in. 
+Your first step will be to find an issue to fix or a feature to add.  You then make a "pull request" when you have completed and initially tested a modification to a branch of the code (a pull request could also be made from a forked version of the project). The request goes to project maintainers who then review the changes and can make comments in return, and when satisfied can merge the changes into a main or pre-release branch. 
 
 The basic work-flow  is a follows:
 
@@ -28,12 +28,12 @@ The basic work-flow  is a follows:
 2. Pick an issue to fix or a feature to add.
 3. Create a new branch from the branch which your change is targeting.
 4. Modify code and/or create tests of it.
-5. Be sure that all tests of Raven-II pass. (Testing document in the works)
+5. Be sure that all functional and code tests of Raven-II pass. (Functional testing document draft [here](https://docs.google.com/document/d/1LJokxNTZnoSi3W3_7IpqoAryzD19QnKomxj84X1UI6M/edit?usp=sharing) )
 6. Only then commit the changes.
 7. Create a  pull request on GitHub.
 
 After you've submitted your pull request, it will be reviewed by reviewers.
-They may request you to make changes, in which case you may need to:
+They may request you to make changes or run further tests, in which case you may need to:
 
 * Update your pull request
 * Synchronize with master uw-biorobotics/raven2
@@ -67,6 +67,7 @@ A docker container will be coming later this year to facilitate development in t
 # Workflow process
 
 ## Pick an issue to fix or develop a new feature
+You can check the biorobotics lab RAVEN II wiki forum for hints or previous work on your issue/feature. Advice is also available from Applied Dexterity and RAVEN developers around the world via email or posting on the wiki forum.
 
 ### Issues
 There is a list of open issues in the [issues tab](https://github.com/uw-biorobotics/raven2/issues). If you find another issue, open a claim on the issue page before addressing it so that people can find it.
@@ -297,7 +298,7 @@ the requested branch into your Raven-II folder. Go into your folder and execute
     $ git fetch "username"
     $ git checkout -b "branchname" "username"/"branchname"
 
-Then try and execute the code on a Raven-II. If there are any problems, notify the author in the pull request by commenting.
+Then try to execute the code on a Raven-II. If there are any problems, notify the author in the pull request by commenting.
 
 ### Requirements for inclusion
 
