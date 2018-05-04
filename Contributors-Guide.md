@@ -14,7 +14,7 @@ Both producing the code and bringing it to the project are important parts of th
 
 As already said above, we review changes. This idea was borrowed from successful projects like Linux, Python, SAGE and many more. In short, each change is first reviewed by other developers and only when it is approved is the code pushed in.
 
-Just it takes effort to write good and clear code, reviewing other's work needs effort too. There are best practices we try to follow  so that reviewing is fun and effective for both the author and the reviewer. 
+Just like it takes effort to write good and clear code, reviewing other's work needs effort too. There are best practices we try to follow  so that reviewing is fun and effective for both the author and the reviewer. 
 
 Raven-II pull requests are managed by [Applied Dexterity](http://applieddexterity.com) or the [BioRobotics Lab](http://brl.ee.washington.edu)
 
